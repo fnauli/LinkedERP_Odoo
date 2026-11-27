@@ -6,7 +6,7 @@ Instagram + Facebook · **Rabu, 2 Desember 2026, pukul 19.30 WIB** (setelah Isya
 
 | Hal | Isi |
 | --- | --- |
-| Video | **`H8KI_Reel6_5KirimanRibet.mp4`** (27 detik, 9:16) dengan musik **"Funkorama" (Kevin MacLeod)**. Setiap potongan gambar pas di ketukan musik, jadi **jangan diganti lagu lain**. |
+| Video | **`H8KI_Reel6_5KirimanRibet_v2.mp4`** (27 detik, 9:16) dengan musik **"Funkorama" (Kevin MacLeod)** saja, tanpa suara orang di latar. Setiap potongan gambar pas di ketukan musik, jadi **jangan diganti lagu lain**. |
 | Sampul | `COVER_H8KI_Reel6_5KirimanRibet.jpg` |
 | Format | **Hitung mundur #5 sampai #1** (format yang membuat orang menonton sampai habis). Hook: **"5 KIRIMAN PALING RIBET" + "#1 bikin kaget"**. #5 Spare part motor, #4 Sepeda balap, #3 Barang pecah belah, #2 Dispenser (packing kayu), **#1 Peti kayu RAKSASA** (orang berdiri di sampingnya untuk menunjukkan ukurannya). Lalu "Semua ditimbang, dicek & dikemas aman", truk dimuat malam hari: "Malam ini, semuanya berangkat." |
 | Ajakan | Pertanyaan di akhir video: **"Barang paling ribet yang pernah kamu kirim? Tulis di komentar"**, plus "Kirim barang besar? Chat WA · link di bio" dan Follow. |
@@ -15,7 +15,7 @@ Instagram + Facebook · **Rabu, 2 Desember 2026, pukul 19.30 WIB** (setelah Isya
 
 ## 2. Cara posting (Rabu, tepat 19.30)
 
-1. Instagram, **+**, **Reel**, pilih `H8KI_Reel6_5KirimanRibet.mp4`.
+1. Instagram, **+**, **Reel**, pilih `H8KI_Reel6_5KirimanRibet_v2.mp4`.
 2. **Jangan tambah lagu.** Ganti nama audio menjadi `5 Kiriman Paling Ribet · H8KI`.
 3. Jangan potong, jangan tambah filter, teks, atau stiker.
 4. Tempel caption di bawah. **Kredit musik wajib ada.**

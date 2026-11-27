@@ -7,6 +7,7 @@ import render_r6 as V
 SR, DUR = 48000, V.DUR
 N = int(SR * DUR)
 rng = np.random.default_rng(11)
+NO_VOICES = True
 mix = np.zeros((N, 2))
 
 
@@ -58,7 +59,7 @@ put(seg * g[:, None], 0.0)
 CLIP = {v: wavread(f"../aud/{v}.wav") for v in ("v1", "v2", "v3")}
 SRC = {"K": ("v3", 46.0), "C": ("v1", 22.3), "B": ("v1", 5.0), "D": ("v1", 40.5), "A": ("v1", 0.0),
        "E2b": ("v2", 0.0), "G": ("v3", 31.0), "H": ("v3", 6.0), "I": ("v3", 53.5)}
-for t0, t1, segn, s0, s1 in V.SHOTS:
+for t0, t1, segn, s0, s1 in ([] if NO_VOICES else V.SHOTS):   # v2: no outlet sound (people talking)
     v, base = SRC[segn]
     d = min(t1, DUR) - t0 + 0.08
     a = CLIP[v][int((base + s0) * SR):int((base + s0) * SR) + int(d * SR)].copy()
