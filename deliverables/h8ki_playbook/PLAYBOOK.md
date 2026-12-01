@@ -1,4 +1,4 @@
-# H8ki Logistik Lionindo — Reels Playbook
+# H8KI Logistik Lionindo — Reels Playbook
 
 Hand-over file for any new session (Claude Code or a claude.ai Project). Read this first, then
 `content_plan.csv` for what to make next.
@@ -7,14 +7,14 @@ Hand-over file for any new session (Claude Code or a claude.ai Project). Read th
 
 | Item | Rule |
 |---|---|
-| Brand name | **H8ki Logistik Lionindo** (as in the logo) |
+| Brand name | **H8KI Logistik Lionindo** (as in the logo) |
 | Legal name | **PT Hoki Logistik Lionindo** |
-| Owner | **Gunardi Minah**, credited as "Owner H8ki". He approved use of his voice (Reel 7). |
+| Owner | **Gunardi Minah**, credited as "Owner H8KI". He approved use of his voice (Reel 7). |
 | Instagram | @hokilogistiklionindo; branch collaborators @hokilogistiklionindotg, @hoki.cibubur |
 | Never | Tag or mention **Lion Parcel** (no #lionparcel). Name a **city or a single branch**: content represents all branches; leave the Instagram location empty. |
 | Privacy | Blur readable addresses, names, shipper or company names on boxes and crates. Customers only with their permission. Everyone on camera or audio must agree. |
-| Hashtags | Always #H8ki #H8kiLogistikLionindo, plus 3–4 topical ones |
-| **WhatsApp in every Reel** | Every Reel must lead to a sale: (1) the H8ki central WhatsApp number shown large on the end card, (2) the number in the caption plus "klik link di bio", (3) bio link `wa.me/62…?text=Halo%20H8ki%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` so Instagram chats can be counted, (4) promoted Reels use the "Send WhatsApp message" button. Caption links are not clickable on Instagram, so always point to the bio. |
+| Hashtags | Always #H8KI #H8KILogistikLionindo, plus 3–4 topical ones |
+| **WhatsApp in every Reel** | Every Reel must lead to a sale: (1) the H8KI central WhatsApp number shown large on the end card, (2) the number in the caption plus "klik link di bio", (3) bio link `wa.me/62…?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` so Instagram chats can be counted, (4) promoted Reels use the "Send WhatsApp message" button. Caption links are not clickable on Instagram, so always point to the bio. |
 | Paid ads | Meta Ads Manager, not the Promote button. Split: 50% followers (best organic Reel), 30% click-to-WhatsApp, 20% testing new Reels (IDR 50K/day for 3 days). Never buy followers. Report weekly: followers, WhatsApp chats, cost per follower, cost per chat. |
 | Language | Videos, captions and posting guides in Bahasa Indonesia. Talk to Ferry (LinkedERP) in English. |
 
@@ -28,7 +28,7 @@ Hand-over file for any new session (Claude Code or a claude.ai Project). Read th
 | 4 | Misi Kurir #1 | Held back (too close to Reel 2) |
 | 5 | 200 Kardus. 1 Hari. (real footage + map) | Posted |
 | 6 | 5 Kiriman Paling Ribet (countdown) | Posted (caption still has the old Lion Parcel footer: suggest editing) |
-| 7 | Pesan dari Lapangan (owner's voice) | Post `H8KI_Reel7_PesanDariLapangan_v5.mp4` on Fri 4 Dec 2026 19.30 WIB |
+| 7 | Pesan dari Lapangan (owner's voice) | Post `H8KI_Reel7_PesanDariLapangan_v6.mp4` on Fri 4 Dec 2026 19.30 WIB |
 
 Lessons from the trial: real team footage beats AI stories; text hook readable from frame 1; music must be
 one continuous licensed track with cuts on its beat; no buttons/CTAs during an emotional moment; avoid
@@ -83,5 +83,5 @@ itself needs the team's footage first, so the task should end by listing the foo
 |---|---|
 | `PLAYBOOK.md` | This file |
 | `content_plan.csv` | 52-week plan, one row per Reel (read by sessions) |
-| `H8ki_Content_Plan_52_Weeks.xlsx` | The same plan for Ferry and the H8ki team, with a status column and pillar counts |
+| `H8KI_Content_Plan_52_Weeks.xlsx` | The same plan for Ferry and the H8KI team, with a status column and pillar counts |
 | `build_plan.py` | Regenerates both from one list |

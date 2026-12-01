@@ -1,5 +1,5 @@
-"""Build the H8ki Logistik Lionindo 52-week Reels plan: content_plan.csv (read by future sessions) and
-H8ki_Content_Plan_52_Weeks.xlsx (shared with the team).  python3 build_plan.py"""
+"""Build the H8KI Logistik Lionindo 52-week Reels plan: content_plan.csv (read by future sessions) and
+H8KI_Content_Plan_52_Weeks.xlsx (shared with the team).  python3 build_plan.py"""
 import csv, datetime as dt
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -17,28 +17,28 @@ D = dt.date
 P = [
  (D(2026,12,9),"19.30","B","Akhir tahun","Tips list","3 cara packing biar paket nggak rusak","Tiga langkah packing barang mudah pecah, satu per satu dengan teks besar.","Tangan tim membungkus barang: bubble wrap, kardus double, stiker FRAGILE (close-up, horizontal & vertikal)","Simpan video ini sebelum kirim paket"),
  (D(2026,12,16),"19.30","A","Setelah 12.12 (Harbolnas)","Real footage + counter","Setelah 12.12, ini isi gudang kami","Tumpukan paket setelah Harbolnas, penghitung paket naik, tim bekerja cepat.","Wide shot tumpukan paket, tim menyortir, truk dimuat (10-20 detik per shot)","Follow untuk cerita tim kami"),
- (D(2026,12,23),"19.30","D","Natal & akhir tahun","Reminder","Mau kirim kado akhir tahun? Kirim lebih awal","Pengingat kirim lebih awal sebelum libur akhir tahun, dengan tanggal batas dari H8ki.","Paket kado dibungkus rapi, tim tersenyum menyerahkan paket","Chat WhatsApp, link di bio"),
+ (D(2026,12,23),"19.30","D","Natal & akhir tahun","Reminder","Mau kirim kado akhir tahun? Kirim lebih awal","Pengingat kirim lebih awal sebelum libur akhir tahun, dengan tanggal batas dari H8KI.","Paket kado dibungkus rapi, tim tersenyum menyerahkan paket","Chat WhatsApp, link di bio"),
  (D(2026,12,30),"19.30","C","Refleksi 2026","Pesan dari Lapangan #2","Pesan Owner untuk tim di akhir 2026","Pesan singkat Pak Gunardi untuk tim dan pelanggan, teks kata per kata.","Rekaman suara/video Owner 20-30 detik di tempat tenang + foto bersama tim","Tag teman kerja kamu"),
- (D(2027,1,6),"19.30","A","Awal tahun","Timelapse","Satu hari di H8ki: dari pagi sampai malam","Jam berjalan dari pagi ke malam, dari pickup sampai loading.","Klip pendek tiap 1-2 jam selama satu hari kerja (pagi, siang, sore, malam)","Follow untuk cerita tim kami"),
+ (D(2027,1,6),"19.30","A","Awal tahun","Timelapse","Satu hari di H8KI: dari pagi sampai malam","Jam berjalan dari pagi ke malam, dari pickup sampai loading.","Klip pendek tiap 1-2 jam selama satu hari kerja (pagi, siang, sore, malam)","Follow untuk cerita tim kami"),
  (D(2027,1,13),"19.30","B","","Explainer","Berat volume itu apa sih?","Penjelasan sederhana berat volume dengan kardus nyata dan meteran.","Tim mengukur kardus dengan meteran, menimbang di timbangan, angka di layar","Simpan biar nggak kaget ongkir"),
  (D(2027,1,20),"19.30","C","","Kiriman Paling Ribet #2","5 kiriman paling ribet bulan ini","Hitung mundur #5 sampai #1, #1 jadi kejutan.","Satu klip 5 detik untuk tiap barang besar/aneh yang dikirim bulan ini","Barang paling ribet yang pernah kamu kirim?"),
  (D(2027,1,27),"19.30","C","","Kenalan sama Tim #1","Kenalan sama tim: siapa yang packing paketmu?","Satu anggota tim, tiga pertanyaan singkat, teks besar.","Wawancara 30 detik (izin anggota tim), klip ia bekerja","Sapa dia di komentar"),
  (D(2027,2,3),"19.30","D","Imlek (6 Feb)","Tips + ucapan","Kirim hampers Imlek tanpa drama","Tips kirim hampers dan ucapan Gong Xi Fa Cai dari tim.","Hampers dibungkus, tim memberi salam","Chat WhatsApp, link di bio"),
  (D(2027,2,10),"20.30","D","Awal Ramadan (perkiraan 8 Feb)","Real footage","Ramadan, tim tetap jalan","Suasana kerja saat puasa, momen buka bersama di outlet.","Tim bekerja sore hari, buka puasa bersama (izin semua yang tampil)","Tag teman kerja kamu"),
  (D(2027,2,17),"20.30","B","Ramadan","Tips list","Packing parcel Lebaran biar sampai utuh","Langkah packing parcel makanan dan kaca.","Close-up packing parcel: kardus double, sekat, stiker FRAGILE","Simpan sebelum kirim parcel"),
- (D(2027,2,24),"20.30","D","Ramadan","Reminder","Jangan mepet! Batas aman kirim sebelum Lebaran","Tanggal batas aman kirim (dari H8ki), dibuat sangat jelas.","Kalender/teks + tumpukan paket + tim","Share ke keluarga yang mau kirim paket"),
+ (D(2027,2,24),"20.30","D","Ramadan","Reminder","Jangan mepet! Batas aman kirim sebelum Lebaran","Tanggal batas aman kirim (dari H8KI), dibuat sangat jelas.","Kalender/teks + tumpukan paket + tim","Share ke keluarga yang mau kirim paket"),
  (D(2027,3,3),"20.30","A","Puncak musim kirim","Real footage + counter","Seminggu sebelum Lebaran, ini yang terjadi di gudang kami","Volume puncak, kerja malam, penghitung paket.","Malam hari: loading truk, tumpukan paket, tim lembur","Follow untuk cerita tim kami"),
- (D(2027,3,10),"08.00","D","Idul Fitri (perkiraan 10 Mar)","Ucapan","Selamat Idul Fitri dari keluarga besar H8ki","Ucapan hangat dari tim semua cabang.","Foto/klip tim semua cabang berbaju Lebaran","Mohon maaf lahir dan batin"),
+ (D(2027,3,10),"08.00","D","Idul Fitri (perkiraan 10 Mar)","Ucapan","Selamat Idul Fitri dari keluarga besar H8KI","Ucapan hangat dari tim semua cabang.","Foto/klip tim semua cabang berbaju Lebaran","Mohon maaf lahir dan batin"),
  (D(2027,3,17),"19.30","C","Setelah Lebaran","Pesan dari Lapangan #3","Terima kasih untuk tim yang lembur sebelum Lebaran","Pesan Owner untuk tim, klip kerja malam.","Rekaman suara Owner + klip lembur dari minggu sebelumnya","Tag teman kerja kamu"),
  (D(2027,3,24),"19.30","B","","Tips","Paket datang? Rekam saat buka paket","Kenapa video unboxing penting sebagai bukti.","Tangan membuka paket sambil merekam dengan HP","Simpan & share"),
  (D(2027,3,31),"19.30","C","","Kiriman Paling Ribet #3","5 kiriman paling ribet setelah Lebaran","Hitung mundur, #1 kejutan.","Klip 5 detik per barang besar/aneh","Barang paling ribet yang pernah kamu kirim?"),
  (D(2027,4,7),"19.30","C","","Kenalan sama Tim #2","Kenalan sama tim: kurir kami","Satu kurir, tiga pertanyaan, satu hari kerja.","Wawancara 30 detik + klip di jalan (izin)","Sapa dia di komentar"),
  (D(2027,4,14),"19.30","B","","Explainer","Cara hitung ongkir sendiri: P × L × T","Rumus sederhana, contoh dengan kardus nyata.","Meteran, kardus, kalkulator di HP","Cek ongkir via WhatsApp, link di bio"),
- (D(2027,4,21),"19.30","D","Hari Kartini","Spotlight","Perempuan di balik paketmu","Tim perempuan H8ki: admin, packing, kasir.","Klip tim perempuan bekerja + kalimat singkat (izin)","Tag perempuan hebat di sekitarmu"),
+ (D(2027,4,21),"19.30","D","Hari Kartini","Spotlight","Perempuan di balik paketmu","Tim perempuan H8KI: admin, packing, kasir.","Klip tim perempuan bekerja + kalimat singkat (izin)","Tag perempuan hebat di sekitarmu"),
  (D(2027,4,28),"19.30","A","","Customer story","Dari toko online kecil ke seluruh Indonesia","Kisah pelanggan UMKM yang rutin kirim (dengan izin pelanggan).","Klip toko/produk pelanggan + paketnya di outlet","Punya toko online? Chat WhatsApp"),
  (D(2027,5,5),"19.30","D","Hari Buruh (1 Mei)","Tribute","Terima kasih, para pekerja logistik","Montase tim bekerja, ucapan terima kasih.","Klip tangan & wajah tim bekerja (izin)","Tag teman kerja kamu"),
  (D(2027,5,12),"19.30","B","","Tips","Kirim elektronik: kapan perlu packing kayu?","Barang apa yang perlu packing kayu dan kenapa.","Proses membuat packing kayu, barang elektronik","Simpan sebelum kirim elektronik"),
- (D(2027,5,19),"19.30","D","Idul Adha (perkiraan 17 Mei)","Ucapan","Selamat Idul Adha dari tim H8ki","Ucapan singkat, nilai berbagi.","Foto/klip tim","Follow untuk cerita tim kami"),
+ (D(2027,5,19),"19.30","D","Idul Adha (perkiraan 17 Mei)","Ucapan","Selamat Idul Adha dari tim H8KI","Ucapan singkat, nilai berbagi.","Foto/klip tim","Follow untuk cerita tim kami"),
  (D(2027,5,26),"19.30","C","","Kiriman Paling Ribet #4","5 kiriman paling ribet bulan ini","Hitung mundur, #1 kejutan.","Klip 5 detik per barang besar/aneh","Barang paling ribet yang pernah kamu kirim?"),
  (D(2027,6,2),"19.30","A","","Real footage + counter","Satu truk muat berapa paket?","Menghitung paket saat satu truk dimuat sampai penuh.","Satu sesi loading truk dari kosong sampai penuh (rekam terus)","Tebak dulu di komentar"),
  (D(2027,6,9),"19.30","C","","Kenalan sama Tim #3","Kenalan sama tim: admin di balik layar","Satu admin, tiga pertanyaan.","Wawancara 30 detik + klip di meja (izin)","Sapa dia di komentar"),
@@ -51,7 +51,7 @@ P = [
  (D(2027,7,28),"19.30","D","Tahun ajaran baru","Tips","Anak kos baru? Kirim barang pindahan begini","Tips kirim barang pindahan untuk mahasiswa baru.","Kardus pindahan, buku, kipas, dibungkus","Share ke teman yang mau ngekos"),
  (D(2027,8,4),"19.30","C","","Kenalan sama Tim #4","Kenalan sama tim: yang paling lama bekerja","Anggota tim paling senior, kisahnya singkat.","Wawancara 30 detik (izin) + foto lama jika ada","Sapa dia di komentar"),
  (D(2027,8,11),"19.30","D","Menjelang 17 Agustus","Real footage","Merah putih di gudang kami","Tim menghias outlet dan bekerja dengan semangat kemerdekaan.","Tim memasang bendera/dekorasi, baju merah putih","Tag teman kerja kamu"),
- (D(2027,8,17),"09.00","D","HUT RI ke-82","Ucapan","Dirgahayu Indonesia dari tim H8ki","Ucapan singkat dari tim semua cabang.","Foto/klip tim semua cabang memberi hormat/senyum","Merdeka!"),
+ (D(2027,8,17),"09.00","D","HUT RI ke-82","Ucapan","Dirgahayu Indonesia dari tim H8KI","Ucapan singkat dari tim semua cabang.","Foto/klip tim semua cabang memberi hormat/senyum","Merdeka!"),
  (D(2027,8,25),"19.30","B","","Tips","Paket berat? Cara kirim yang aman","Tips packing dan mengangkat barang berat.","Tim mengangkat dan mengemas barang berat dengan benar","Simpan sebelum kirim barang berat"),
  (D(2027,9,1),"19.30","C","","Pesan dari Lapangan #5","Pesan Owner: tentang melayani pelanggan","Pesan singkat Owner tentang pelayanan.","Rekaman suara Owner + klip pelayanan di outlet","Tag teman kerja kamu"),
  (D(2027,9,8),"19.30","D","Hari Pelanggan Nasional (4 Sep)","Thank-you","Terima kasih, pelanggan setia","Ucapan terima kasih, sapaan untuk pelanggan (dengan izin).","Tim memegang tulisan terima kasih, klip pelanggan datang (izin)","Tag pelanggan setia kami"),
@@ -61,10 +61,10 @@ P = [
  (D(2027,10,6),"19.30","D","Hari Batik (2 Okt)","Real footage","Hari ini tim kami kerja pakai batik","Tim berbatik saat bekerja.","Klip tim berbatik di semua cabang","Tag teman kerja kamu"),
  (D(2027,10,13),"19.30","C","","Kenalan sama Tim #5","Kenalan sama tim: wajah baru","Anggota tim baru, kesan pertama.","Wawancara 30 detik (izin)","Sapa dia di komentar"),
  (D(2027,10,20),"19.30","B","Menjelang 11.11","Tips seller","Siap-siap 11.11: tips kirim saat ramai","Tips seller menghadapi lonjakan pesanan.","Tumpukan paket, tim menyortir","Simpan & share"),
- (D(2027,10,27),"19.30","D","Sumpah Pemuda (28 Okt)","Spotlight","Anak muda di balik pengiriman","Tim muda H8ki dan semangatnya.","Klip tim muda bekerja + kalimat singkat (izin)","Tag teman seumuranmu"),
+ (D(2027,10,27),"19.30","D","Sumpah Pemuda (28 Okt)","Spotlight","Anak muda di balik pengiriman","Tim muda H8KI dan semangatnya.","Klip tim muda bekerja + kalimat singkat (izin)","Tag teman seumuranmu"),
  (D(2027,11,3),"19.30","C","","Kiriman Paling Ribet #7","5 kiriman paling ribet bulan ini","Hitung mundur, #1 kejutan.","Klip 5 detik per barang besar/aneh","Barang paling ribet yang pernah kamu kirim?"),
  (D(2027,11,10),"19.30","D","Hari Pahlawan","Tribute","Pahlawan paketmu: kurir kami","Penghormatan untuk kurir yang mengantar setiap hari.","Klip kurir di jalan dan saat serah terima (izin)","Tag kurir langgananmu"),
- (D(2027,11,17),"19.30","B","Setelah 11.11","Tips","Paket belum sampai? Cara cek statusnya","Cara cek status paket lewat WhatsApp H8ki.","Layar chat contoh (tanpa data asli)","Chat WhatsApp, link di bio"),
+ (D(2027,11,17),"19.30","B","Setelah 11.11","Tips","Paket belum sampai? Cara cek statusnya","Cara cek status paket lewat WhatsApp H8KI.","Layar chat contoh (tanpa data asli)","Chat WhatsApp, link di bio"),
  (D(2027,11,24),"19.30","C","Akhir tahun","Pesan dari Lapangan #6","Satu tahun konsisten: pesan Owner","Refleksi satu tahun konten dan kerja tim.","Rekaman suara Owner + klip terbaik setahun","Tag teman kerja kamu"),
  (D(2027,12,1),"19.30","D","Ulang tahun konten","Recap","52 minggu, satu cerita: terima kasih","Montase 52 Reels, terima kasih untuk tim dan pelanggan.","Potongan dari semua Reels","Follow untuk cerita tahun depan"),
 ]
@@ -84,7 +84,7 @@ ws.title = "Plan 52 Weeks"
 F = "Arial"
 thin = Side(style="thin", color="CFD3DA")
 navy = PatternFill("solid", fgColor="14213D")
-ws["A1"] = "H8ki Logistik Lionindo — Instagram Reels plan, 52 weeks (Dec 2026 – Dec 2027)"
+ws["A1"] = "H8KI Logistik Lionindo — Instagram Reels plan, 52 weeks (Dec 2026 – Dec 2027)"
 ws["A1"].font = Font(name=F, size=14, bold=True, color="14213D")
 ws["A2"] = ("One Reel a week. Times are WIB and get a final check each week (Instagram peak + timing chart). "
             "Edit only the Status column (yellow) and Notes. Islamic holiday dates are estimates until the government sets them.")
@@ -141,13 +141,13 @@ s2.cell(row=8, column=1, value="Total").font = Font(name=F, size=10, bold=True)
 s2.cell(row=8, column=3, value="=SUM(C4:C7)").font = Font(name=F, size=10, bold=True)
 s2.cell(row=8, column=4, value="=SUM(D4:D7)").font = Font(name=F, size=10, bold=True)
 rules = [
-    ("Brand name", "H8ki Logistik Lionindo (legal name: PT Hoki Logistik Lionindo). Owner credit: Gunardi Minah, Owner H8ki."),
+    ("Brand name", "H8KI Logistik Lionindo (legal name: PT Hoki Logistik Lionindo). Owner credit: Gunardi Minah, Owner H8KI."),
     ("Never", "Tag or mention Lion Parcel. Name one city or one branch (content represents all branches). Show readable addresses or customer data."),
     ("Permission", "Everyone shown or heard must agree. Customer stories only with the customer's permission."),
     ("Footage", "Send original files (Google Drive), not via WhatsApp. Hold the phone steady; 10-20 seconds per shot; vertical unless noted."),
     ("Posting time", "Default Wednesday 19.30 WIB (after Isya). Ramadan: 20.30. Holiday greetings: morning of the day. Final slot is checked each week."),
     ("Music", "Licensed tracks only; keep the credit line in the caption when the licence asks for it."),
-    ("Every post", "Cover, caption with hashtags #H8ki #H8kiLogistikLionindo, pinned first comment, Story share, report after 1 h / 24 h / 72 h."),
+    ("Every post", "Cover, caption with hashtags #H8KI #H8KILogistikLionindo, pinned first comment, Story share, report after 1 h / 24 h / 72 h."),
 ]
 s2["A11"] = "Rules for every Reel"
 s2["A11"].font = Font(name=F, size=13, bold=True, color="14213D")
@@ -160,5 +160,5 @@ for row in s2.iter_rows():
     for cell in row:
         if cell.font.name != F:
             cell.font = Font(name=F, size=cell.font.size or 10, bold=cell.font.bold, color=cell.font.color)
-wb.save("H8ki_Content_Plan_52_Weeks.xlsx")
+wb.save("H8KI_Content_Plan_52_Weeks.xlsx")
 print("ok", len(P))
