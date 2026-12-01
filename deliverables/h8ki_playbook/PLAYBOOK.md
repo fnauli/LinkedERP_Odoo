@@ -14,6 +14,8 @@ Hand-over file for any new session (Claude Code or a claude.ai Project). Read th
 | Never | Tag or mention **Lion Parcel** (no #lionparcel). Name a **city or a single branch**: content represents all branches; leave the Instagram location empty. |
 | Privacy | Blur readable addresses, names, shipper or company names on boxes and crates. Customers only with their permission. Everyone on camera or audio must agree. |
 | Hashtags | Always #H8ki #H8kiLogistikLionindo, plus 3–4 topical ones |
+| **WhatsApp in every Reel** | Every Reel must lead to a sale: (1) the H8ki central WhatsApp number shown large on the end card, (2) the number in the caption plus "klik link di bio", (3) bio link `wa.me/62…?text=Halo%20H8ki%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` so Instagram chats can be counted, (4) promoted Reels use the "Send WhatsApp message" button. Caption links are not clickable on Instagram, so always point to the bio. |
+| Paid ads | Meta Ads Manager, not the Promote button. Split: 50% followers (best organic Reel), 30% click-to-WhatsApp, 20% testing new Reels (IDR 50K/day for 3 days). Never buy followers. Report weekly: followers, WhatsApp chats, cost per follower, cost per chat. |
 | Language | Videos, captions and posting guides in Bahasa Indonesia. Talk to Ferry (LinkedERP) in English. |
 
 ## 2. Where things stand (Dec 2026)
@@ -32,8 +34,8 @@ Lessons from the trial: real team footage beats AI stories; text hook readable f
 one continuous licensed track with cuts on its beat; no buttons/CTAs during an emotional moment; avoid
 repeating an earlier Reel's format; audio in sync with the picture; footage via WhatsApp is too low-res.
 
-Commercial: a proposal (1 Reel a week chosen; packages at IDR 2.5M / 4.5M / 7.5M a month, 20% off the
-first three months) is under discussion. **Never commit pricing to the repo.**
+Commercial: 1 Reel a week agreed in principle, plus paid Meta ads (budget under IDR 5M a month) aimed at
+WhatsApp enquiries. Pricing lives outside the repo: **never commit prices.**
 
 ## 3. The weekly routine (one Reel a week)
 
