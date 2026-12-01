@@ -70,13 +70,36 @@ P = [
 ]
 assert len(P) == 52, len(P)
 DAYS = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
+WA = "Nomor WA pusat di layar penutup + di caption; \"klik link di bio\" (wa.me dengan pesan otomatis)"
+ADS_END = D(2027, 5, 31)
+
+
+def ads_for(d, first_of_month):
+    """Paid-ads action for the week (first 6 months; after that per the month-6 review)."""
+    if d > ADS_END:
+        return "Sesuai keputusan evaluasi bulan ke-6"
+    test = "Cek 24 jam; jika lolos: uji iklan Rp 50rb/hari x 3 hari (kunjungan profil)"
+    if d.month == 12 and d.year == 2026:
+        if first_of_month:
+            return ("Minggu ini: uji Reels 5, 6 dan 7 yang sudah tayang (Rp 50rb/hari x 3 hari masing-masing); "
+                    "Reels dengan biaya/follower termurah dipromosikan ± Rp 65rb/hari sampai akhir Desember")
+        return test
+    if first_of_month:
+        return test + ". + Mulai promosi follower bulan ini: Reels termurah biaya/follower bulan lalu, ± Rp 65rb/hari"
+    return test
+
+
+def wa_target(d):
+    return {3: "15", 4: "20", 5: "25"}.get(d.month, "dicatat") if D(2027, 3, 1) <= d <= ADS_END else ("dicatat" if d <= ADS_END else "")
 
 with open("content_plan.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(["no", "date", "day", "time_wib", "pillar", "pillar_name", "occasion", "format", "hook", "concept",
-                "footage_needed", "cta", "status"])
+                "footage_needed", "cta", "whatsapp", "paid_ads", "status"])
+    seen = set()
     for k, (d, t, p, occ, fmt, hook, con, foot, cta) in enumerate(P, 1):
-        w.writerow([k, d.isoformat(), DAYS[d.weekday()], t, p, PILLARS[p][0], occ, fmt, hook, con, foot, cta, "Planned"])
+        fm = (d.year, d.month) not in seen; seen.add((d.year, d.month))
+        w.writerow([k, d.isoformat(), DAYS[d.weekday()], t, p, PILLARS[p][0], occ, fmt, hook, con, foot, cta, WA, ads_for(d, fm), "Planned"])
 
 wb = Workbook()
 ws = wb.active
@@ -90,8 +113,8 @@ ws["A2"] = ("One Reel a week. Times are WIB and get a final check each week (Ins
             "Edit only the Status column (yellow) and Notes. Islamic holiday dates are estimates until the government sets them.")
 ws["A2"].font = Font(name=F, size=10, italic=True, color="6B7280")
 hdr = ["No", "Date", "Day", "Time (WIB)", "Pillar", "Occasion", "Format", "Hook (on screen)", "Concept",
-       "Footage needed from the team", "Call to action", "Status", "Notes"]
-widths = [5, 12, 9, 10, 20, 24, 22, 38, 46, 52, 30, 18, 30]
+       "Footage needed from the team", "Call to action", "WhatsApp in the Reel", "Paid ads this week", "Status", "Notes"]
+widths = [5, 12, 9, 10, 20, 24, 22, 38, 46, 52, 30, 34, 44, 18, 30]
 for c, (h, wd) in enumerate(zip(hdr, widths), 1):
     cell = ws.cell(row=4, column=c, value=h)
     cell.font = Font(name=F, size=10, bold=True, color="FFFFFF")
@@ -100,9 +123,11 @@ for c, (h, wd) in enumerate(zip(hdr, widths), 1):
     ws.column_dimensions[cell.column_letter].width = wd
 ws.row_dimensions[4].height = 30
 yellow = PatternFill("solid", fgColor="FFF4C2")
+seen = set()
 for k, (d, t, p, occ, fmt, hook, con, foot, cta) in enumerate(P, 1):
     r = 4 + k
-    vals = [k, d, DAYS[d.weekday()], t, f"{p} · {PILLARS[p][0]}", occ, fmt, hook, con, foot, cta, "Planned", ""]
+    fm = (d.year, d.month) not in seen; seen.add((d.year, d.month))
+    vals = [k, d, DAYS[d.weekday()], t, f"{p} · {PILLARS[p][0]}", occ, fmt, hook, con, foot, cta, WA, ads_for(d, fm), "Planned", ""]
     for c, v in enumerate(vals, 1):
         cell = ws.cell(row=r, column=c, value=v)
         cell.font = Font(name=F, size=10, bold=(c == 8))
@@ -110,15 +135,15 @@ for k, (d, t, p, occ, fmt, hook, con, foot, cta) in enumerate(P, 1):
         cell.border = Border(bottom=thin)
     ws.cell(row=r, column=2).number_format = "DD MMM YYYY"
     ws.cell(row=r, column=5).fill = PatternFill("solid", fgColor=PILLARS[p][2])
-    ws.cell(row=r, column=12).fill = yellow
+    ws.cell(row=r, column=14).fill = yellow
     ws.row_dimensions[r].height = 58
 last = 4 + len(P)
 dv = DataValidation(type="list", formula1='"Planned,Footage requested,Footage received,Edited,Approved,Posted,Skipped"', allow_blank=False)
 ws.add_data_validation(dv)
-dv.add(f"L5:L{last}")
+dv.add(f"N5:N{last}")
 ws.freeze_panes = "C5"
-ws.auto_filter.ref = f"A4:M{last}"
-ws.cell(row=5, column=12).comment = Comment("Choose from the list: Planned, Footage requested, Footage received, Edited, Approved, Posted, Skipped.", "LinkedERP")
+ws.auto_filter.ref = f"A4:O{last}"
+ws.cell(row=5, column=14).comment = Comment("Choose from the list: Planned, Footage requested, Footage received, Edited, Approved, Posted, Skipped.", "LinkedERP")
 
 s2 = wb.create_sheet("Pillars & Rules")
 s2.column_dimensions["A"].width = 26
@@ -136,7 +161,7 @@ for i, (key, (name, desc, col)) in enumerate(PILLARS.items()):
     s2.cell(row=r, column=1, value=f"{key} · {name}").fill = PatternFill("solid", fgColor=col)
     s2.cell(row=r, column=2, value=desc)
     s2.cell(row=r, column=3, value=f"=COUNTIF('Plan 52 Weeks'!$E$5:$E${last},\"{key} ·*\")")
-    s2.cell(row=r, column=4, value=f"=COUNTIFS('Plan 52 Weeks'!$E$5:$E${last},\"{key} ·*\",'Plan 52 Weeks'!$L$5:$L${last},\"Posted\")")
+    s2.cell(row=r, column=4, value=f"=COUNTIFS('Plan 52 Weeks'!$E$5:$E${last},\"{key} ·*\",'Plan 52 Weeks'!$N$5:$N${last},\"Posted\")")
 s2.cell(row=8, column=1, value="Total").font = Font(name=F, size=10, bold=True)
 s2.cell(row=8, column=3, value="=SUM(C4:C7)").font = Font(name=F, size=10, bold=True)
 s2.cell(row=8, column=4, value="=SUM(D4:D7)").font = Font(name=F, size=10, bold=True)
@@ -147,6 +172,8 @@ rules = [
     ("Footage", "Send original files (Google Drive), not via WhatsApp. Hold the phone steady; 10-20 seconds per shot; vertical unless noted."),
     ("Posting time", "Default Wednesday 19.30 WIB (after Isya). Ramadan: 20.30. Holiday greetings: morning of the day. Final slot is checked each week."),
     ("Music", "Licensed tracks only; keep the credit line in the caption when the licence asks for it."),
+    ("WhatsApp", "Every Reel: central WhatsApp number on the end card and in the caption, plus 'klik link di bio' (wa.me link with the automatic message 'saya dari Instagram')."),
+    ("Paid ads", "Max Rp 3 juta a month incl. PPN: Rp 1.95 jt follower promotion + Rp 750 rb tests. Only Reels that pass the 24-hour check. Never buy followers."),
     ("Every post", "Cover, caption with hashtags #H8KI #H8KILogistikLionindo, pinned first comment, Story share, report after 1 h / 24 h / 72 h."),
 ]
 s2["A11"] = "Rules for every Reel"
@@ -160,5 +187,48 @@ for row in s2.iter_rows():
     for cell in row:
         if cell.font.name != F:
             cell.font = Font(name=F, size=cell.font.size or 10, bold=cell.font.bold, color=cell.font.color)
+s3 = wb.create_sheet("Ads 6 Months")
+s3["A1"] = "Paid ads plan, first 6 months (max Rp 3 juta a month including PPN)"
+s3["A1"].font = Font(name=F, size=13, bold=True, color="14213D")
+cols = ["Month", "Follower promotion", "Tests of new Reels", "Ads total", "PPN 11%", "Paid to Meta", "Follower target (end of month)", "WhatsApp chats target", "Focus"]
+cw = [10, 20, 20, 16, 14, 16, 18, 16, 60]
+for c, (h, wd) in enumerate(zip(cols, cw), 1):
+    cell = s3.cell(row=3, column=c, value=h)
+    cell.font = Font(name=F, size=10, bold=True, color="FFFFFF"); cell.fill = navy
+    cell.alignment = Alignment(wrap_text=True, vertical="center")
+    s3.column_dimensions[cell.column_letter].width = wd
+s3.row_dimensions[3].height = 32
+plan6 = [("Dec 2026", 1950000, 750000, 1200, "tracked", "Set-up: central WhatsApp number, bio link, ad account. Week 1: test Reels 5, 6, 7; promote the cheapest per follower for the rest of the month. Measure the real cost per follower."),
+         ("Jan 2027", 1950000, 750000, 1550, "tracked", "Promote the Reel with the lowest cost per follower for the whole month."),
+         ("Feb 2027", 1950000, 750000, 1900, "tracked", "Ramadan content. Month-3 review: continue, change targets or change approach."),
+         ("Mar 2027", 1950000, 750000, 2300, 15, "Lebaran season: 'batas aman kirim' Reel. WhatsApp chat target starts."),
+         ("Apr 2027", 1950000, 750000, 2650, 20, "Collab posts with branch accounts and customers (with permission)."),
+         ("May 2027", 1950000, 750000, 3000, 25, "6-month report; decide the budget for the next 6 months.")]
+for i, (m, fol, tst, tgt, wa, focus) in enumerate(plan6):
+    r = 4 + i
+    s3.cell(row=r, column=1, value=m)
+    s3.cell(row=r, column=2, value=fol); s3.cell(row=r, column=3, value=tst)
+    s3.cell(row=r, column=4, value=f"=B{r}+C{r}")
+    s3.cell(row=r, column=5, value=f"=ROUND(D{r}*0.11,0)")
+    s3.cell(row=r, column=6, value=f"=D{r}+E{r}")
+    s3.cell(row=r, column=7, value=tgt); s3.cell(row=r, column=8, value=wa); s3.cell(row=r, column=9, value=focus)
+    for c in range(1, 10):
+        cell = s3.cell(row=r, column=c)
+        cell.font = Font(name=F, size=10, color="0000FF" if c in (2, 3, 7, 8) else "000000")
+        cell.alignment = Alignment(wrap_text=True, vertical="top")
+        if c in (2, 3, 4, 5, 6):
+            cell.number_format = '"Rp "#,##0'
+        if c == 7:
+            cell.number_format = '#,##0'
+    s3.row_dimensions[r].height = 32
+s3.cell(row=10, column=1, value="Total").font = Font(name=F, size=10, bold=True)
+for c in "BCDEF":
+    cell = s3[f"{c}10"]; cell.value = f"=SUM({c}4:{c}9)"; cell.font = Font(name=F, size=10, bold=True); cell.number_format = '"Rp "#,##0'
+s3["A12"] = ("Blue = planning inputs (edit them). December is the measuring month: the follower target is lower while the tests run. "
+             "Follower targets assume about Rp 6.000 per follower from ads plus organic growth; the real figure is known after December "
+             "and the targets are updated then. Months 7-12 are decided at the month-6 review.")
+s3["A12"].font = Font(name=F, size=10, italic=True, color="6B7280")
+s3.merge_cells("A12:I13"); s3["A12"].alignment = Alignment(wrap_text=True, vertical="top")
+s3.row_dimensions[12].height = 30
 wb.save("H8KI_Content_Plan_52_Weeks.xlsx")
 print("ok", len(P))
