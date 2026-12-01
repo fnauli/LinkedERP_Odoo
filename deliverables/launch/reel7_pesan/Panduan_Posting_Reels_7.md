@@ -23,7 +23,7 @@ Instagram + Facebook · **Jumat, 4 Desember 2026, pukul 19.30 WIB** (setelah Isy
 ## 3. Cara posting (Jumat, tepat 19.30)
 
 1. Instagram, **+**, **Reel**, pilih `H8KI_Reel7_PesanDariLapangan_v5.mp4`.
-2. **Jangan tambah lagu dari Instagram.** Ganti nama audio menjadi `Pesan dari Lapangan · H8KI`.
+2. **Jangan tambah lagu dari Instagram.** Ganti nama audio menjadi `Pesan dari Lapangan · H8ki`.
 3. Jangan potong, jangan tambah filter, teks, atau stiker.
 4. Tempel caption di bawah.
 5. Sampul: `COVER_H8KI_Reel7_PesanDariLapangan.jpg`.
