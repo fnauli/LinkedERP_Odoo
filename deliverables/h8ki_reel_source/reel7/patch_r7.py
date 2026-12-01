@@ -43,7 +43,7 @@ def mic_icon(size):
     return im.resize((size, size), Image.LANCZOS)
 
 
-CREDIT = pill("Suara asli Gunardi Minah, Owner H8KI", font("b", 36), INK + (255,), icon=mic_icon(46), padx=34, h=92)
+CREDIT = pill("Suara asli Gunardi Minah, Owner HLL", font("b", 36), INK + (255,), icon=mic_icon(46), padx=34, h=92)
 
 
 def card():
@@ -66,6 +66,16 @@ def patch(img, t):
         draw_text(img, "Malam itu, saat truk dimuat,", font("sb", 52), W / 2, 330 + d1, WHITE, a1 * a, s1, shadow=0.6, blur=10)
         a2, s2, d2 = pop(t, 0.7, 0.55, None, rise=20)
         draw_text(img, "Owner kami bilang satu hal:", font("xb", 66), W / 2, 428 + d2, GOLD, a2 * a, s2, shadow=0.6, blur=10)
+    if t >= T_END + 1.25:                          # end card: replace the brand line (HLL, no Lion Parcel)
+        arr = np.asarray(img).astype(np.float32)
+        y0, y1, x0, x1 = 1125, 1245, 60, 1020
+        top, bot = arr[y0 - 1, x0:x1], arr[y1, x0:x1]
+        w = np.linspace(0, 1, y1 - y0)[:, None, None]
+        arr[y0:y1, x0:x1] = top[None] * (1 - w) + bot[None] * w
+        img.paste(Image.fromarray(arr.astype(np.uint8)), (0, 0))
+        a3, s3, d3 = pop(t, T_END + 1.3, 0.5)
+        draw_text(img, "HLL  ·  H8KI Logistik Lionindo  ·  Tangerang", font("m", 32), W / 2, 1170 + d3,
+                  (220, 225, 235), a3, s3, shadow=0.9, blur=10)
     a = ease_out(lin(t, 2.9, 3.3)) * (1 - ease_io(lin(t, T_END - 0.3, T_END)))
     if a > 0:
         paste_layer(img, CREDIT, W / 2, 260, a)
