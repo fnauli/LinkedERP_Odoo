@@ -1,6 +1,6 @@
 # Panduan Posting Reels #7: "PESAN DARI LAPANGAN"
 
-Instagram + Facebook · **Rabu, 9 Desember 2026, pukul 19.30 WIB** (satu minggu setelah Reels #6) · akun @hokilogistiklionindo
+Instagram + Facebook · **Jumat, 4 Desember 2026, pukul 19.30 WIB** (setelah Isya, dua hari setelah Reels #6) · akun @hokilogistiklionindo
 
 ## 1. Ringkasan
 
@@ -18,7 +18,7 @@ Instagram + Facebook · **Rabu, 9 Desember 2026, pukul 19.30 WIB** (satu minggu 
 - [ ] **Minta izin** anggota tim yang suaranya dipakai (orang yang merekam video malam itu). Tanyakan juga apakah ia ingin namanya disebut. Kalau ya, ganti "tim lapangan kami" di caption dengan namanya.
 - [ ] Putar video sekali dengan suara. Pastikan teks sesuai dengan yang diucapkan.
 
-## 3. Cara posting (Rabu, tepat 19.30)
+## 3. Cara posting (Jumat, tepat 19.30)
 
 1. Instagram, **+**, **Reel**, pilih `H8KI_Reel7_PesanDariLapangan.mp4`.
 2. **Jangan tambah lagu dari Instagram.** Ganti nama audio menjadi `Pesan dari Lapangan · H8KI`.
