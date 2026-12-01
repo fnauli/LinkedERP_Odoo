@@ -1,0 +1,118 @@
+# Instagram H8KI: Panduan Eksekusi Langkah demi Langkah
+Desember 2026 – Mei 2027 · tidak perlu pengalaman media sosial
+
+## Rencananya dalam satu paragraf
+
+Posting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga di 30 menit pertama. Besoknya, cek dua angka. Kalau Reels bagus, tayangkan ke orang baru dengan iklan Rp 50.000 per hari selama 3 hari ("uji"). Setiap bulan, Reels uji dengan biaya per follower paling murah dipromosikan sebulan penuh, sekitar Rp 65.000 per hari. Setiap Reels menampilkan nomor WhatsApp. Setiap Senin, catat 6 angka. Anggaran iklan: maksimal Rp 3 juta per bulan termasuk PPN, dibayar langsung oleh H8KI ke Meta. Target: sekitar 3.000 follower di akhir Mei (paling sedikit 2.500) dan sekitar 80.000 tayangan per bulan dari iklan.
+
+## Bagian 1: persiapan sekali saja (minggu 7 Desember, ± 2 jam)
+
+| # | Langkah | Caranya |
+|---|---|---|
+| 1 | Dapatkan nomor WhatsApp pusat dari H8KI | Satu nomor untuk semua cabang, di aplikasi WhatsApp Business, dengan satu admin yang membalas dalam 15 menit pada jam kerja |
+| 2 | Pastikan akun sudah akun Profesional | Instagram > Profil > ☰ > Pengaturan > "Jenis akun dan alat". Harus tertulis Bisnis. Jika belum, ketuk "Beralih ke akun profesional" > Bisnis |
+| 3 | Pasang link WhatsApp di bio | Edit profil > Tautan > Tambah tautan eksternal. Tempel `https://wa.me/62XXXXXXXXXX?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` (ganti 62XXXXXXXXXX dengan nomornya; angka 0 di depan menjadi 62). Judul: "Chat WhatsApp / Cek Ongkir". Pindahkan ke paling atas |
+| 4 | Tambahkan tombol WhatsApp | Edit profil > Tombol tindakan (atau Opsi kontak) > WhatsApp > masukkan nomor yang sama |
+| 5 | Tambahkan metode pembayaran iklan | Instagram > Profil > ☰ > "Pembayaran iklan". Pakai kartu H8KI atau metode pembayaran yang tersedia di Indonesia. H8KI membayar langsung ke Meta |
+| 6 | Buat label di WhatsApp | Di WhatsApp Business: Label > label baru "Instagram". Admin memberi label pada setiap chat yang diawali "saya dari Instagram" |
+| 7 | Bentuk tim siaga | Grup WhatsApp "Tim Siaga Reels" berisi minimal 10 orang (target 20) dari semua cabang, semuanya sudah follow akun H8KI. Pilih satu koordinator |
+| 8 | Catat angka awal | Jumlah follower hari ini dan tanggalnya. Semua hasil diukur dari angka ini |
+
+## Bagian 2: setiap minggu
+
+### Senin: minta video
+Kirim teks "Footage needed" (video yang perlu direkam) untuk Reels berikutnya dari rencana 52 minggu (kolom J) ke tim. Minta file asli lewat Google Drive, bukan WhatsApp.
+
+### Rabu 19.30: posting Reels + tim siaga
+Ikuti panduan posting Reels tersebut. Setiap Reels wajib memuat:
+- nomor WhatsApp di layar terakhir video;
+- nomor WhatsApp di caption + "klik link di bio" (link di caption tidak bisa diklik);
+- hashtag #H8KI #H8KILogistikLionindo;
+- tanpa Lion Parcel dan tanpa nama kota.
+
+**Tim siaga (30 menit pertama):**
+
+| Waktu | Yang dilakukan |
+|---|---|
+| 19.15 | Koordinator mengirim pengingat ke grup: "15 menit lagi Reels baru tayang" |
+| 19.31 | Link Reels dikirim ke grup |
+| 19.31 – 20.00 | Setiap anggota: tonton sampai habis (jangan di-skip), like, simpan, tulis komentar asli minimal 4 kata (jawab pertanyaan di caption, jangan sama semua), share ke Story dan ke Status/grup WhatsApp |
+| 20.00 | Koordinator mencatat berapa orang yang ikut (minimal 10) |
+
+### Kamis 19.30: cek 24 jam (5 menit)
+Buka Reels > "Lihat insight". Lihat:
+
+| Angka | Di mana | Lolos jika |
+|---|---|---|
+| Rasio lewati (skip rate) | "Rasio lewati": orang yang menggulir pergi di 3 detik pertama | di bawah 50% |
+| Rata-rata waktu tonton | "Rata-rata waktu tonton" | minimal 8 detik |
+
+**Lolos = keduanya OK.** Jika tidak lolos, jangan diiklankan; catat alasannya (biasanya 3 detik pertama kurang menarik).
+
+### Kamis (hanya jika lolos): mulai uji 3 hari
+1. Buka Reels > ketuk **Promosikan reel** (Boost).
+2. Tujuan: **Lebih banyak kunjungan profil**.
+3. Pemirsa: **Buat sendiri**. Nama: "Area H8KI". Lokasi: area sekitar setiap cabang (± 10–15 km). Usia 20–45. Minat: "belanja online", "usaha kecil", "e-commerce". Simpan sekali, lalu pakai lagi setiap minggu.
+4. Anggaran: **Rp 50.000 per hari**, durasi **3 hari**.
+5. Ketuk **Promosikan reel**. Meta meninjau iklan (biasanya beberapa jam).
+
+### Senin setelah uji: hitung hasilnya
+Instagram > Profil > Dasbor profesional > Alat iklan > promosi yang sudah selesai. Catat **jumlah yang dibelanjakan**, **jumlah follow** (follower baru dari promosi) dan **tayangan**.
+
+**Biaya per follower = jumlah dibelanjakan ÷ jumlah follow.** Contoh: Rp 150.000 ÷ 25 follow = Rp 6.000 per follower.
+
+## Bagian 3: setiap bulan
+
+### Minggu pertama setiap bulan: mulai promosi follower bulanan
+1. Pilih Reels dengan **biaya per follower paling murah** dari uji bulan lalu.
+2. Promosikan dengan tujuan **Lebih banyak kunjungan profil**, pemirsa "Area H8KI", **Rp 65.000 per hari** sampai hari terakhir bulan itu.
+3. Jangan menjalankan dua promosi bulanan sekaligus.
+
+### Setiap Senin: cek keamanan
+Lihat biaya per follower promosi bulanan untuk 7 hari terakhir:
+
+| Biaya per follower | Yang dilakukan |
+|---|---|
+| Rp 6.000 atau kurang | Sesuai target. Biarkan berjalan |
+| Rp 6.000 – 10.000 | Lanjutkan, tetapi siapkan Reels terbaik berikutnya |
+| Di atas Rp 10.000 | Hentikan (Alat iklan > Jeda) dan promosikan Reels uji terbaik berikutnya |
+
+### Desember berbeda
+Minggu pertama: uji tiga Reels yang sudah tayang (5, 6 dan 7), masing-masing Rp 50.000 per hari selama 3 hari. Mulai minggu kedua, promosikan yang paling murah sekitar Rp 65.000 per hari sampai 31 Desember.
+
+## Bagian 4: laporan Senin (satu tabel, kirim ke H8KI)
+
+| Minggu | Total follower | Follower baru minggu ini | Tayangan dari iklan | Biaya iklan minggu ini | Biaya per follower | Tim siaga ikut | Chat WhatsApp "Instagram" (dicatat) |
+|---|---|---|---|---|---|---|---|
+| 7 Des | 1.000 | – | – | – | – | – | – |
+
+## Bagian 5: batas anggaran (jangan dilewati)
+
+| Pos | Per bulan |
+|---|---|
+| Promosi follower bulanan | ± Rp 1.950.000 (Rp 65.000 × 30 hari) |
+| Uji Reels baru | ± Rp 750.000 (maksimal 5 uji × Rp 150.000) |
+| PPN 11% (ditambahkan Meta) | ± Rp 297.000 |
+| **Total maksimal** | **Rp 2.997.000** |
+
+Jika Reels tidak lolos cek 24 jam, uangnya tidak dipakai.
+
+## Bagian 6: target dan titik evaluasi
+
+| Akhir bulan | Follower | Tayangan dari iklan |
+|---|---|---|
+| Des | 1.200 | ± 80.000 |
+| Jan | 1.550 | ± 80.000 |
+| Feb | 1.900 | ± 80.000 (evaluasi bulan ke-3) |
+| Mar | 2.300 | ± 80.000 |
+| Apr | 2.650 | ± 80.000 |
+| Mei | 3.000 (paling sedikit 2.500) | ± 80.000 |
+
+- **Chat WhatsApp** dicatat setiap minggu, tetapi belum dijadikan target di 6 bulan pertama.
+- **Akhir Desember:** biaya per follower yang sebenarnya sudah diketahui. Jika jauh dari Rp 6.000, target diperbarui dan disampaikan ke H8KI.
+- **Akhir Februari:** putuskan bersama H8KI untuk lanjut, ubah, atau berhenti.
+- **Jangan pernah** membeli follower atau memakai "jasa follower": akun bisa rusak.
+
+## Yang dikirim ke Claude setiap minggu
+
+Kirim angka laporan Senin dan tangkapan layar insight Reels. Claude memeriksa angkanya, memilih Reels berikutnya untuk dipromosikan, dan menyiapkan Reels, cover, caption dan panduan posting berikutnya.

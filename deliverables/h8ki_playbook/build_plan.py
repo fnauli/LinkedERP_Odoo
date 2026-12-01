@@ -174,6 +174,7 @@ rules = [
     ("Music", "Licensed tracks only; keep the credit line in the caption when the licence asks for it."),
     ("WhatsApp", "Every Reel: central WhatsApp number on the end card and in the caption, plus 'klik link di bio' (wa.me link with the automatic message 'saya dari Instagram')."),
     ("Paid ads", "Max Rp 3 juta a month incl. PPN: Rp 1.95 jt follower promotion + Rp 750 rb tests. Only Reels that pass the 24-hour check. Never buy followers."),
+    ("Standby team", "At least 10 people (target 20) from all branches watch to the end, like, save, comment (4+ words, not identical) and share in the first 30 minutes after every post (19.30-20.00)."),
     ("Every post", "Cover, caption with hashtags #H8KI #H8KILogistikLionindo, pinned first comment, Story share, report after 1 h / 24 h / 72 h."),
 ]
 s2["A11"] = "Rules for every Reel"
@@ -190,7 +191,7 @@ for row in s2.iter_rows():
 s3 = wb.create_sheet("Ads 6 Months")
 s3["A1"] = "Paid ads plan, first 6 months (max Rp 3 juta a month including PPN)"
 s3["A1"].font = Font(name=F, size=13, bold=True, color="14213D")
-cols = ["Month", "Follower promotion", "Tests of new Reels", "Ads total", "PPN 11%", "Paid to Meta", "Follower target (end of month)", "WhatsApp chats target", "Focus"]
+cols = ["Month", "Follower promotion", "Tests of new Reels", "Ads total", "PPN 11%", "Paid to Meta", "Follower target (end of month)", "Views from ads (approx.)", "Focus"]
 cw = [10, 20, 20, 16, 14, 16, 18, 16, 60]
 for c, (h, wd) in enumerate(zip(cols, cw), 1):
     cell = s3.cell(row=3, column=c, value=h)
@@ -198,12 +199,12 @@ for c, (h, wd) in enumerate(zip(cols, cw), 1):
     cell.alignment = Alignment(wrap_text=True, vertical="center")
     s3.column_dimensions[cell.column_letter].width = wd
 s3.row_dimensions[3].height = 32
-plan6 = [("Dec 2026", 1950000, 750000, 1200, "tracked", "Set-up: central WhatsApp number, bio link, ad account. Week 1: test Reels 5, 6, 7; promote the cheapest per follower for the rest of the month. Measure the real cost per follower."),
-         ("Jan 2027", 1950000, 750000, 1550, "tracked", "Promote the Reel with the lowest cost per follower for the whole month."),
-         ("Feb 2027", 1950000, 750000, 1900, "tracked", "Ramadan content. Month-3 review: continue, change targets or change approach."),
-         ("Mar 2027", 1950000, 750000, 2300, 15, "Lebaran season: 'batas aman kirim' Reel. WhatsApp chat target starts."),
-         ("Apr 2027", 1950000, 750000, 2650, 20, "Collab posts with branch accounts and customers (with permission)."),
-         ("May 2027", 1950000, 750000, 3000, 25, "6-month report; decide the budget for the next 6 months.")]
+plan6 = [("Dec 2026", 1950000, 750000, 1200, 80000, "Set-up: central WhatsApp number, bio link, ad account. Week 1: test Reels 5, 6, 7; promote the cheapest per follower for the rest of the month. Measure the real cost per follower."),
+         ("Jan 2027", 1950000, 750000, 1550, 80000, "Promote the Reel with the lowest cost per follower for the whole month."),
+         ("Feb 2027", 1950000, 750000, 1900, 80000, "Ramadan content. Month-3 review: continue, change targets or change approach."),
+         ("Mar 2027", 1950000, 750000, 2300, 80000, "Lebaran season: 'batas aman kirim' Reel, the most important Reel of the year."),
+         ("Apr 2027", 1950000, 750000, 2650, 80000, "Collab posts with branch accounts and customers (with permission)."),
+         ("May 2027", 1950000, 750000, 3000, 80000, "6-month report; decide the budget for the next 6 months.")]
 for i, (m, fol, tst, tgt, wa, focus) in enumerate(plan6):
     r = 4 + i
     s3.cell(row=r, column=1, value=m)
@@ -218,7 +219,7 @@ for i, (m, fol, tst, tgt, wa, focus) in enumerate(plan6):
         cell.alignment = Alignment(wrap_text=True, vertical="top")
         if c in (2, 3, 4, 5, 6):
             cell.number_format = '"Rp "#,##0'
-        if c == 7:
+        if c in (7, 8):
             cell.number_format = '#,##0'
     s3.row_dimensions[r].height = 32
 s3.cell(row=10, column=1, value="Total").font = Font(name=F, size=10, bold=True)
@@ -226,7 +227,7 @@ for c in "BCDEF":
     cell = s3[f"{c}10"]; cell.value = f"=SUM({c}4:{c}9)"; cell.font = Font(name=F, size=10, bold=True); cell.number_format = '"Rp "#,##0'
 s3["A12"] = ("Blue = planning inputs (edit them). December is the measuring month: the follower target is lower while the tests run. "
              "Follower targets assume about Rp 6.000 per follower from ads plus organic growth; the real figure is known after December "
-             "and the targets are updated then. Months 7-12 are decided at the month-6 review.")
+             "and the targets are updated then. Views: Rp 2,7 juta at Rp 23.000-32.000 per 1.000 views is about 84.000-117.000; 80.000 is the safe target. WhatsApp chats are recorded weekly but are not a target in the first 6 months. Months 7-12 are decided at the month-6 review.")
 s3["A12"].font = Font(name=F, size=10, italic=True, color="6B7280")
 s3.merge_cells("A12:I13"); s3["A12"].alignment = Alignment(wrap_text=True, vertical="top")
 s3.row_dimensions[12].height = 30
