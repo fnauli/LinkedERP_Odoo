@@ -3,7 +3,7 @@ Desember 2026 – Mei 2027 · tidak perlu pengalaman media sosial
 
 ## Rencananya dalam satu paragraf
 
-Posting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga di 30 menit pertama. Besoknya, cek dua angka. Kalau Reels bagus, tayangkan ke orang baru dengan iklan Rp 50.000 per hari selama 3 hari ("uji"). Setiap bulan, Reels uji dengan biaya per follower paling murah dipromosikan sebulan penuh, sekitar Rp 65.000 per hari. Setiap Reels menampilkan nomor WhatsApp. Setiap Senin, catat 6 angka. Anggaran iklan: maksimal Rp 3 juta per bulan termasuk PPN, dibayar langsung oleh H8KI ke Meta. Target: sekitar 3.000 follower di akhir Mei (paling sedikit 2.500) dan sekitar 80.000 tayangan per bulan dari iklan.
+Posting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga di 30 menit pertama. Besoknya, cek dua angka. Kalau Reels bagus, tayangkan ke orang baru dengan iklan Rp 50.000 per hari selama 3 hari ("uji"). Setiap bulan, Reels uji dengan biaya per follower paling murah dipromosikan sebulan penuh, sekitar Rp 65.000 per hari. Setiap Reels menampilkan nomor WhatsApp. Setiap Senin, catat 6 angka. Anggaran iklan: maksimal Rp 3 juta per bulan termasuk PPN, dibayar langsung oleh H8KI ke Meta. Perkiraan: sekitar 3.000 follower di akhir Mei (paling sedikit 2.500) dan sekitar 80.000 tayangan berbayar per bulan. 10.000 follower adalah target jangka panjang (lihat Bagian 7).
 
 ## Bagian 1: persiapan sekali saja (minggu 7 Desember, ± 2 jam)
 
@@ -108,10 +108,31 @@ Jika Reels tidak lolos cek 24 jam, uangnya tidak dipakai.
 | Apr | 2.650 | ± 80.000 |
 | Mei | 3.000 (paling sedikit 2.500) | ± 80.000 |
 
+- **Tayangan 80.000 adalah jumlah dari semua Reels yang dipromosikan dalam sebulan, bukan per Reels:** ± 55.000–60.000 dari promosi bulanan (1 Reels) + ± 5.000 per Reels uji (4–5 Reels). Jika tidak ada Reels yang lolos uji, minimal ± 55.000. Saat Ramadan–Lebaran dan 11.11/12.12 biaya iklan naik, jadi tayangan bisa lebih rendah. Tayangan organik di setiap Reels datang di luar angka ini.
 - **Chat WhatsApp** dicatat setiap minggu, tetapi belum dijadikan target di 6 bulan pertama.
 - **Akhir Desember:** biaya per follower yang sebenarnya sudah diketahui. Jika jauh dari Rp 6.000, target diperbarui dan disampaikan ke H8KI.
 - **Akhir Februari:** putuskan bersama H8KI untuk lanjut, ubah, atau berhenti.
 - **Jangan pernah** membeli follower atau memakai "jasa follower": akun bisa rusak.
+
+## Bagian 7: target 10.000 follower dan cara menyampaikannya
+
+Perlu ± 9.000 follower baru. Dengan biaya rata-rata ± Rp 6.500 per follower dari iklan dan ± 100 follower organik per bulan:
+
+| Pilihan | Biaya per bulan (termasuk PPN) | Follower bulan ke-6 | Capai 10.000 |
+|---|---|---|---|
+| A · Rencana saat ini | ± Rp 3 juta | ± 3.000 | ± 18 bulan (13–22) |
+| B · Dinaikkan | ± Rp 5 juta | ± 5.000 | ± 12 bulan (8–15) |
+| C · Agresif | ± Rp 10 juta | ± 8.000–9.000 | ± 7–9 bulan |
+
+Semakin besar anggaran di area yang sama, biaya per follower biasanya ikut naik. Tabel ini diperbarui setelah bulan 1 dengan biaya per follower yang sebenarnya.
+
+**Yang kami janjikan (bisa dikontrol):** 1 Reels setiap minggu tepat waktu; cover, caption dan panduan posting; iklan sesuai aturan dan tidak melewati anggaran; laporan setiap Senin dengan angka asli; evaluasi bulan 1 dan 3 dengan proyeksi baru.
+
+**Yang kami perkirakan (tidak bisa dijamin):** jumlah follower, tayangan berbayar, waktu mencapai 10.000 follower, chat WhatsApp.
+
+**Penentu hasil:** kualitas dan kiriman video dari tim, keikutsertaan tim siaga, biaya iklan Meta yang naik-turun, dan respon pasar terhadap setiap Reels.
+
+Semua proyeksi adalah perkiraan berdasarkan rata-rata pasar Indonesia, bukan jaminan hasil.
 
 ## Yang dikirim ke Claude setiap minggu
 

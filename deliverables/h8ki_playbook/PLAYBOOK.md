@@ -37,7 +37,10 @@ repeating an earlier Reel's format; audio in sync with the picture; footage via 
 
 Commercial: LinkedERP charges H8KI nothing for now. H8KI's only cost is Meta ads, max Rp 3 juta a month
 including PPN, paid directly to Meta. Targets for Dec 2026 – May 2027: about 3,000 followers (floor 2,500)
-and about 80,000 views a month from ads. WhatsApp chats are recorded, not targeted, in the first 6 months.
+and about 80,000 views a month from ads. WhatsApp chats are recorded, not targeted, in the first 6 months. The owner's
+long-term goal is 10,000 followers: at about Rp 3 juta a month that is roughly 18 months (13–22); about 12 months
+at Rp 5 juta; 7–9 months at Rp 10 juta. Always present results as estimate ranges with review points (month 1 and 3);
+commit only to the work (weekly Reel, ads within budget, Monday report), never to a follower number.
 
 ## 3. The weekly routine (one Reel a week)
 

@@ -67,7 +67,7 @@ async function icon(Comp, color, size = 256) {
   });
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.6, y: 4.6, w: 12.1, h: 2.0, rectRadius: 0.12, fill: { color: C.background2 } });
   T(s, "Target yang kami pegang", { x: 0.95, y: 4.8, w: 6, h: 0.4, fontSize: 16, bold: true, color: C.text2 });
-  [["± 3.000", "follower di bulan ke-6 (dari ± 1.000), paling sedikit 2.500"], ["± 80.000", "tayangan per bulan dari iklan"], ["≥ 10 orang", "tim siaga di 30 menit pertama setiap posting"]].forEach(([b, l], j) => {
+  [["± 3.000", "follower di bulan ke-6 (paling sedikit 2.500). 10.000 = target jangka panjang"], ["± 80.000", "tayangan per bulan dari iklan"], ["≥ 10 orang", "tim siaga di 30 menit pertama setiap posting"]].forEach(([b, l], j) => {
     const x = 0.95 + j * 3.95;
     T(s, b, { x, y: 5.25, w: 3.7, h: 0.7, fontSize: 30, bold: true, color: j === 0 ? C.accent1 : C.text2 });
     T(s, l, { x, y: 5.95, w: 3.6, h: 0.5, fontSize: 13, color: C.accent4, valign: "top" });
@@ -113,7 +113,7 @@ async function icon(Comp, color, size = 256) {
     T(s, a, { x: 9.2, y: 2.45 + k * 0.6, w: 1.7, h: 0.45, fontSize: 14, bold: k === 2, color: C.text1 });
     T(s, b, { x: 10.8, y: 2.45 + k * 0.6, w: 1.65, h: 0.45, fontSize: 14, bold: k === 2, color: k === 2 ? C.accent1 : C.text1, align: "right" });
   });
-  T(s, "Rp 2,7 juta iklan ≈ 84.000–117.000 tayangan per bulan (Rp 23–32 ribu per 1.000 tayangan). Target kami: ± 80.000.",
+  T(s, "± 80.000 tayangan berbayar/bulan: ± 55.000–60.000 dari promosi bulanan + ± 5.000 per Reels uji. Minimal ± 55.000 jika tidak ada uji.",
     { x: 9.2, y: 4.35, w: 3.2, h: 1.5, fontSize: 12, italic: true, color: C.accent4, valign: "top" });
   T(s, "Aturan: hanya Reels yang lolos cek 24 jam yang diiklankan. Tidak pernah membeli follower (merusak akun).",
     { x: 0.6, y: 6.2, w: 12.1, h: 0.45, fontSize: 12, italic: true, color: C.accent4 });
@@ -185,7 +185,7 @@ async function icon(Comp, color, size = 256) {
   s.addText("Proyeksi 6 bulan (sengaja hati-hati)", { placeholder: "title" });
   const proj = [["Akhir bulan", "Des", "Jan", "Feb", "Mar", "Apr", "Mei"],
     ["Total follower (realistis)", "1.200", "1.550", "1.900", "2.300", "2.650", "3.000"],
-    ["Tayangan dari iklan per bulan", "± 80.000", "± 80.000", "± 80.000", "± 80.000", "± 80.000", "± 80.000"],
+    ["Tayangan berbayar per bulan (total)", "± 80.000", "± 80.000", "± 80.000", "± 80.000", "± 80.000", "± 80.000"],
     ["Chat WhatsApp dari Instagram", "dicatat", "dicatat", "dicatat", "dicatat", "dicatat", "dicatat"]];
   const rows = proj.map((r, i) => r.map((v, c) => ({ text: v, options: {
     bold: i === 0 || c === 0, color: i === 0 ? "FFFFFF" : (v === "dicatat" ? "6B7280" : "1B1F2A"), italic: v === "dicatat",
@@ -200,8 +200,45 @@ async function icon(Comp, color, size = 256) {
     T(s, b, { x: x + 0.3, y: 4.15, w: 3.3, h: 0.6, fontSize: 24, bold: true, color: C.text2 });
     T(s, d, { x: x + 0.3, y: 4.8, w: 3.3, h: 1.3, fontSize: 12, color: C.text1, valign: "top" });
   });
-  T(s, "Chat WhatsApp dan pelanggan baru dicatat setiap minggu, tetapi belum dijadikan target di 6 bulan pertama. Fokus: tayangan dan follower.",
+  T(s, "Tayangan = jumlah dari Reels yang dipromosikan (bukan per Reels): ± 55–60 ribu dari promosi bulanan + ± 5 ribu per Reels uji. Bisa lebih rendah saat Ramadan–Lebaran dan 11.11/12.12 karena biaya iklan naik. Chat WhatsApp dicatat, belum ditargetkan.",
     { x: 0.6, y: 6.4, w: 12.1, h: 0.4, fontSize: 12, italic: true, color: C.accent4 });
+
+  // 7b. When is 10.000 realistic
+  s = pres.addSlide({ masterName: "CONTENT" });
+  s.addText("Target 10.000 follower: kapan realistis?", { placeholder: "title" });
+  T(s, "Perlu ± 9.000 follower baru. Dengan biaya rata-rata ± Rp 6.500 per follower dari iklan (promosi + uji) dan ± 100 follower organik per bulan:",
+    { x: 0.6, y: 1.3, w: 12.1, h: 0.6, fontSize: 15, color: C.text1, valign: "top" });
+  const opt = [["Pilihan", "Biaya per bulan (termasuk PPN)", "Follower bulan ke-6 (perkiraan)", "Capai 10.000 (perkiraan)", "Total 6 bulan"],
+    ["A · Rencana saat ini", "± Rp 3 juta", "± 3.000", "± 18 bulan (13–22)", "Rp 18 juta"],
+    ["B · Dinaikkan", "± Rp 5 juta", "± 5.000", "± 12 bulan (8–15)", "Rp 30 juta"],
+    ["C · Agresif", "± Rp 10 juta", "± 8.000–9.000", "± 7–9 bulan", "Rp 60 juta"]];
+  const orows = opt.map((r, i) => r.map((v, c) => ({ text: v, options: {
+    bold: i === 0 || c === 0, color: i === 0 ? "FFFFFF" : "1B1F2A",
+    fill: { color: i === 0 ? "14213D" : (i === 1 ? "E8F5EC" : (i % 2 ? "FFFFFF" : "F2F3F5")) },
+    align: c === 0 ? "left" : "center", valign: "middle", fontSize: 14, fontFace: "Arial" } })));
+  s.addTable(orows, { x: 0.6, y: 2.05, w: 12.1, colW: [2.9, 2.5, 2.4, 2.4, 1.9], rowH: 0.62, border: { type: "solid", pt: 0.5, color: "CFD3DA" } });
+  [["Kenapa tidak lebih cepat", "Area di sekitar cabang terbatas. Semakin besar anggaran, biaya per follower biasanya naik karena orang yang sama terus melihat iklan."],
+   ["Kenapa tidak beli follower", "Follower palsu merusak akun: Reels makin jarang ditampilkan dan tidak ada yang mengirim paket."],
+   ["Angka pasti", "Diketahui setelah bulan 1 (biaya per follower yang sebenarnya). Tabel ini diperbarui saat itu."]].forEach(([h, d], j) => {
+    const x = 0.6 + j * 4.13;
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 4.85, w: 3.85, h: 1.85, rectRadius: 0.12, fill: { color: C.background2 } });
+    T(s, h, { x: x + 0.3, y: 5.0, w: 3.3, h: 0.4, fontSize: 15, bold: true, color: C.text2 });
+    T(s, d, { x: x + 0.3, y: 5.42, w: 3.3, h: 1.2, fontSize: 12, color: C.text1, valign: "top" });
+  });
+
+  // 7c. Commitments vs estimates
+  s = pres.addSlide({ masterName: "CONTENT" });
+  s.addText("Yang kami janjikan dan yang kami perkirakan", { placeholder: "title" });
+  const colw = (x, dark, head, items) => {
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.45, w: 3.85, h: 4.6, rectRadius: 0.12, fill: { color: dark ? C.text2 : C.background2 } });
+    T(s, head, { x: x + 0.35, y: 1.7, w: 3.2, h: 0.5, fontSize: 19, bold: true, color: dark ? C.accent2 : C.text2 });
+    items.forEach((it, k) => T(s, it, { x: x + 0.35, y: 2.35 + k * 0.72, w: 3.2, h: 0.65, fontSize: 13, color: dark ? C.background1 : C.text1, valign: "top" }));
+  };
+  colw(0.6, true, "Kami janjikan", ["1 Reels setiap minggu, tepat waktu", "Cover, caption dan panduan posting", "Iklan dijalankan sesuai aturan, tidak melewati anggaran", "Laporan setiap Senin dengan angka asli", "Evaluasi bulan 1 dan 3 + proyeksi baru"]);
+  colw(4.73, false, "Kami perkirakan", ["Jumlah follower (± 3.000, paling sedikit 2.500)", "Tayangan berbayar (± 80.000/bulan)", "Waktu mencapai 10.000 follower", "Chat WhatsApp (dicatat, belum target)"]);
+  colw(8.86, false, "Penentu hasil", ["Kualitas dan kiriman video dari tim", "Tim siaga ikut setiap posting", "Biaya iklan Meta yang naik-turun", "Respon pasar terhadap setiap Reels"]);
+  T(s, "Semua proyeksi adalah perkiraan berdasarkan rata-rata pasar Indonesia, bukan jaminan hasil. Angka diperbarui dengan data H8KI sendiri setelah bulan pertama.",
+    { x: 0.6, y: 6.25, w: 12.1, h: 0.5, fontSize: 13, bold: true, color: C.text2 });
 
   // 8. Investment: Meta ads only
   s = pres.addSlide({ masterName: "CONTENT" });
