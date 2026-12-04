@@ -30,6 +30,7 @@ Hand-over file for any new session (Claude Code or a claude.ai Project). Read th
 | 5 | 200 Kardus. 1 Hari. (real footage + map) | Posted |
 | 6 | 5 Kiriman Paling Ribet (countdown) | Posted (caption still has the old Lion Parcel footer: suggest editing) |
 | 7 | Pesan dari Lapangan (owner's voice) | Post `H8KI_Reel7_PesanDariLapangan_v6.mp4` on Fri 4 Dec 2026 19.30 WIB |
+| 8 | Beda Barang, Beda Cara Packing (4 shipping-label cards, night outlet footage) | Post `H8KI_Reel8_BedaCaraPacking.mp4` on Wed 9 Dec 2026 19.30 WIB |
 
 Lessons from the trial: real team footage beats AI stories; text hook readable from frame 1; music must be
 one continuous licensed track with cuts on its beat; no buttons/CTAs during an emotional moment; avoid
