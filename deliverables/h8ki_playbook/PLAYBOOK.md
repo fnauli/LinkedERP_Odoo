@@ -15,7 +15,7 @@ Hand-over file for any new session (Claude Code or a claude.ai Project). Read th
 | Privacy | Blur readable addresses, names, shipper or company names on boxes and crates. Customers only with their permission. Everyone on camera or audio must agree. |
 | Hashtags | Always #H8KI #H8KILogistikLionindo, plus 3–4 topical ones |
 | **WhatsApp in every Reel** | Every Reel must lead to a sale: (1) the H8KI central WhatsApp number shown large on the end card, (2) the number in the caption plus "klik link di bio", (3) bio link `wa.me/62…?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` so Instagram chats can be counted, (4) promoted Reels use the "Send WhatsApp message" button. Caption links are not clickable on Instagram, so always point to the bio. |
-| Paid ads | Max Rp 3 juta a month including PPN: about Rp 1.95 jt monthly follower promotion (best tested Reel, goal "More profile visits", ~Rp 65K/day) + about Rp 750K tests (Rp 50K/day x 3 days, only Reels passing the 24-hour check: skip rate under 50% and average watch time at least 8 s). No WhatsApp ads before month 4. Never buy followers. Step-by-step: `Panduan_Eksekusi_6_Bulan.md`. |
+| Paid ads | Max Rp 3 juta a month including PPN: about Rp 1.95 jt monthly follower promotion (best tested Reel, goal "More profile visits", ~Rp 65K/day) + about Rp 750K tests (Rp 50K/day x 3 days, only Reels passing the 24-hour check: skip rate under 50% and average watch time at least 8 s). No WhatsApp ads before month 4. Never buy followers. Step-by-step: `Panduan_Eksekusi_FY27.md`. |
 | Standby team | At least 10 people (target 20) from all branches, in a WhatsApp group: watch to the end, like, save, comment (4+ words, not identical) and share in the first 30 minutes after every post (19.30–20.00). The coordinator records attendance. |
 | Language | Videos, captions and posting guides in Bahasa Indonesia. Talk to Ferry (LinkedERP) in English. |
 
@@ -37,7 +37,7 @@ repeating an earlier Reel's format; audio in sync with the picture; footage via 
 
 Commercial: LinkedERP is helping free of charge (no fee, no revenue) for now; never phrase anything as LinkedERP
 "promising" results. H8KI's only cost is Meta ads, max Rp 3 juta a month
-including PPN, paid directly to Meta. Targets for Dec 2026 – May 2027: about 3,000 followers (floor 2,500)
+including PPN, paid directly to Meta. Plan period FY27 = January – December 2027 (December 2026 is preparation; ads start in January). Estimates: about 3,000 followers by June (range 2,500–4,500) and about 5,700 by December 2027 (range 4,500–8,500)
 and about 80,000 views a month from ads. WhatsApp chats are recorded, not targeted, in the first 6 months. The owner's
 long-term goal is 10,000 followers: at about Rp 3 juta a month that is roughly 18 months (13–22); about 12 months
 at Rp 5 juta; 7–9 months at Rp 10 juta. Always present results as estimate ranges with review points (month 1 and 3);
@@ -91,8 +91,8 @@ itself needs the team's footage first, so the task should end by listing the foo
 | File | What |
 |---|---|
 | `PLAYBOOK.md` | This file |
-| `content_plan.csv` | 52-week plan, one row per Reel (read by sessions) |
+| `content_plan.csv` | FY27 52-week plan (6 Jan – 29 Dec 2027), one row per Reel (read by sessions) |
 | `H8KI_Content_Plan_52_Weeks.xlsx` | The same plan for Ferry and the H8KI team, with a status column and pillar counts |
-| `Panduan_Eksekusi_6_Bulan.md` / `.docx` | Step-by-step guide (Bahasa) to run the posts, standby team and paid ads, no experience needed |
-| `H8KI_Rencana_Instagram_6_Bulan.pptx` / `build_deck_6_bulan.js` | 6-month plan deck for the H8KI team (Bahasa) and its generator |
+| `Panduan_Eksekusi_FY27.md` / `.docx` | Step-by-step guide (Bahasa) to run the posts, standby team and paid ads, no experience needed |
+| `H8KI_Rencana_Instagram_FY27.pptx` / `build_deck_fy27.js` | 6-month plan deck for the H8KI team (Bahasa) and its generator |
 | `build_plan.py` | Regenerates both from one list |

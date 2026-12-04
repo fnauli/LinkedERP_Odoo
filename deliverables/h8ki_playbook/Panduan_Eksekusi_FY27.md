@@ -1,9 +1,9 @@
 # Instagram H8KI: Panduan Eksekusi Langkah demi Langkah
-Desember 2026 – Mei 2027 · tidak perlu pengalaman media sosial
+FY27: Januari – Desember 2027 · tidak perlu pengalaman media sosial
 
 ## Rencananya dalam satu paragraf
 
-Video direkam sebulan sekali, satu bulan sebelumnya (video Januari direkam di Desember). Dari situ disiapkan 4 Reels lengkap, lalu diposting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga di 30 menit pertama. Besoknya, cek dua angka. Kalau Reels bagus, tayangkan ke orang baru dengan iklan Rp 50.000 per hari selama 3 hari ("uji"). Setiap bulan, Reels uji dengan biaya per follower paling murah dipromosikan sebulan penuh, sekitar Rp 65.000 per hari. Setiap Reels menampilkan nomor WhatsApp. Setiap Senin, catat 6 angka. Anggaran iklan: maksimal Rp 3 juta per bulan termasuk PPN, dibayar langsung oleh H8KI ke Meta. Perkiraan: sekitar 3.000 follower di akhir Mei (paling sedikit 2.500) dan sekitar 80.000 tayangan berbayar per bulan. 10.000 follower adalah target jangka panjang (lihat Bagian 8).
+Video direkam sebulan sekali, satu bulan sebelumnya (video Januari direkam di Desember). Dari situ disiapkan 4 Reels lengkap, lalu diposting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga di 30 menit pertama. Besoknya, cek dua angka. Kalau Reels bagus, tayangkan ke orang baru dengan iklan Rp 50.000 per hari selama 3 hari ("uji"). Setiap bulan, Reels uji dengan biaya per follower paling murah dipromosikan sebulan penuh, sekitar Rp 65.000 per hari. Setiap Reels menampilkan nomor WhatsApp. Setiap Senin, catat 6 angka. Anggaran iklan: maksimal Rp 3 juta per bulan termasuk PPN, dibayar langsung oleh H8KI ke Meta. Desember 2026 adalah bulan persiapan; iklan mulai Januari. Perkiraan: sekitar 3.000 follower di akhir Juni, sekitar 5.700 di akhir Desember 2027, dan sekitar 80.000 tayangan berbayar per bulan. 10.000 follower adalah target jangka panjang (lihat Bagian 8).
 
 ## Bagian 1: persiapan sekali saja (minggu 7 Desember, ± 2 jam)
 
@@ -85,8 +85,9 @@ Lihat biaya per follower promosi bulanan untuk 7 hari terakhir:
 | Rp 6.000 – 10.000 | Lanjutkan, tetapi siapkan Reels terbaik berikutnya |
 | Di atas Rp 10.000 | Hentikan (Alat iklan > Jeda) dan promosikan Reels uji terbaik berikutnya |
 
-### Desember berbeda
-Minggu pertama: uji tiga Reels yang sudah tayang (5, 6 dan 7), masing-masing Rp 50.000 per hari selama 3 hari. Mulai minggu kedua, promosikan yang paling murah sekitar Rp 65.000 per hari sampai 31 Desember. Di bulan Desember tim juga merekam video untuk Reels Januari (batas 20 Desember).
+### Desember 2026 dan Januari 2027 berbeda
+- **Desember 2026 (persiapan, tanpa iklan):** selesaikan Bagian 1 dan tim merekam video untuk Reels Januari (batas 20 Desember).
+- **Minggu pertama Januari:** uji Reels 5, 6 dan 7 yang sudah tayang serta Reels 6 Januari, masing-masing Rp 50.000 per hari selama 3 hari. Setelah itu, promosikan yang paling murah sekitar Rp 65.000 per hari sampai 31 Januari.
 
 ## Bagian 5: laporan Senin (satu tabel, kirim ke H8KI)
 
@@ -107,32 +108,39 @@ Jika Reels tidak lolos cek 24 jam, uangnya tidak dipakai.
 
 ## Bagian 7: target dan titik evaluasi
 
-| Akhir bulan | Follower | Tayangan dari iklan |
+| Akhir bulan | Follower (perkiraan) | Tayangan berbayar |
 |---|---|---|
-| Des | 1.200 | ± 80.000 |
-| Jan | 1.550 | ± 80.000 |
-| Feb | 1.900 | ± 80.000 (evaluasi bulan ke-3) |
-| Mar | 2.300 | ± 80.000 |
-| Apr | 2.650 | ± 80.000 |
-| Mei | 3.000 (paling sedikit 2.500) | ± 80.000 |
+| Jan | 1.200 | ± 80.000 |
+| Feb | 1.550 | ± 80.000 |
+| Mar | 1.900 | ± 80.000 (evaluasi bulan ke-3) |
+| Apr | 2.300 | ± 80.000 |
+| Mei | 2.650 | ± 80.000 |
+| Jun | 3.000 (rentang 2.500–4.500) | ± 80.000 (laporan semester) |
+| Jul | 3.450 | ± 80.000 |
+| Agt | 3.900 | ± 80.000 |
+| Sep | 4.350 | ± 80.000 |
+| Okt | 4.800 | ± 80.000 |
+| Nov | 5.250 | lebih rendah (11.11, biaya iklan naik) |
+| Des | 5.700 (rentang 4.500–8.500) | lebih rendah (12.12) |
 
 - **Tayangan 80.000 adalah jumlah dari semua Reels yang dipromosikan dalam sebulan, bukan per Reels:** ± 55.000–60.000 dari promosi bulanan (1 Reels) + ± 5.000 per Reels uji (4–5 Reels). Jika tidak ada Reels yang lolos uji, minimal ± 55.000. Saat Ramadan–Lebaran dan 11.11/12.12 biaya iklan naik, jadi tayangan bisa lebih rendah. Tayangan organik di setiap Reels datang di luar angka ini.
-- **Chat WhatsApp** dicatat setiap minggu, tetapi belum dijadikan target di 6 bulan pertama.
-- **Akhir Desember:** biaya per follower yang sebenarnya sudah diketahui. Jika jauh dari Rp 6.000, target diperbarui dan disampaikan ke H8KI.
-- **Akhir Februari:** putuskan bersama H8KI untuk lanjut, ubah, atau berhenti.
+- **Chat WhatsApp** dicatat setiap minggu, tetapi belum dijadikan target.
+- **Akhir Januari:** biaya per follower yang sebenarnya sudah diketahui. Jika jauh dari Rp 6.000, perkiraan diperbarui dan disampaikan ke H8KI.
+- **Akhir Maret:** putuskan bersama H8KI untuk lanjut, ubah, atau berhenti.
+- **Akhir Juni:** laporan semester dan keputusan anggaran semester 2 (pilihan A, B atau C di Bagian 8).
 - **Jangan pernah** membeli follower atau memakai "jasa follower": akun bisa rusak.
 
 ## Bagian 8: target 10.000 follower dan cara menyampaikannya
 
 Perlu ± 9.000 follower baru. Dengan biaya rata-rata ± Rp 6.500 per follower dari iklan dan ± 100 follower organik per bulan:
 
-| Pilihan | Biaya per bulan (termasuk PPN) | Follower bulan ke-6 | Capai 10.000 |
-|---|---|---|---|
-| A · Rencana saat ini | ± Rp 3 juta | ± 3.000 | ± 18 bulan (13–22) |
-| B · Dinaikkan | ± Rp 5 juta | ± 5.000 | ± 12 bulan (8–15) |
-| C · Agresif | ± Rp 10 juta | ± 8.000–9.000 | ± 7–9 bulan |
+| Pilihan | Biaya per bulan (termasuk PPN) | Follower Juni | Follower Desember 2027 | Capai 10.000 | Total FY27 |
+|---|---|---|---|---|---|
+| A · Rencana saat ini | ± Rp 3 juta | ± 3.000 | ± 5.700 | ± 18 bulan (pertengahan 2028) | Rp 36 juta |
+| B · Dinaikkan | ± Rp 5 juta | ± 5.000 | ± 10.000 | ± 12 bulan (akhir 2027) | Rp 60 juta |
+| C · Agresif | ± Rp 10 juta | ± 8.000–9.000 | 10.000+ | ± 7–9 bulan (Agt–Sep 2027) | Rp 120 juta |
 
-Semakin besar anggaran di area yang sama, biaya per follower biasanya ikut naik. Tabel ini diperbarui setelah bulan 1 dengan biaya per follower yang sebenarnya.
+Semakin besar anggaran di area yang sama, biaya per follower biasanya ikut naik. Tabel ini diperbarui setelah Januari dan di laporan Juni dengan biaya per follower yang sebenarnya.
 
 **Yang kami perkirakan (bukan jaminan):** jumlah follower, tayangan berbayar, waktu mencapai 10.000 follower, chat WhatsApp.
 
