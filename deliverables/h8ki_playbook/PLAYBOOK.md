@@ -94,5 +94,5 @@ itself needs the team's footage first, so the task should end by listing the foo
 | `content_plan.csv` | FY27 52-week plan (6 Jan – 29 Dec 2027), one row per Reel (read by sessions) |
 | `H8KI_Content_Plan_52_Weeks.xlsx` | The same plan for Ferry and the H8KI team, with a status column and pillar counts |
 | `Panduan_Eksekusi_FY27.md` / `.docx` | Step-by-step guide (Bahasa) to run the posts, standby team and paid ads, no experience needed |
-| `H8KI_Rencana_Instagram_FY27.pptx` / `build_deck_fy27.js` | 6-month plan deck for the H8KI team (Bahasa) and its generator |
+| `H8KI_Rencana_Instagram_FY27.pptx` / `build_deck_fy27.js` | FY27 plan deck for the H8KI team (Bahasa) and its generator |
 | `build_plan.py` | Regenerates both from one list |
