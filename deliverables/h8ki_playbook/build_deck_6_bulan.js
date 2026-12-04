@@ -66,7 +66,7 @@ async function icon(Comp, color, size = 256) {
     T(s, d, { x: x + 0.15, y: 3.3, w: 2.55, h: 0.9, fontSize: 13, color: C.text1, align: "center", valign: "top" });
   });
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.6, y: 4.6, w: 12.1, h: 2.0, rectRadius: 0.12, fill: { color: C.background2 } });
-  T(s, "Target yang kami pegang", { x: 0.95, y: 4.8, w: 6, h: 0.4, fontSize: 16, bold: true, color: C.text2 });
+  T(s, "Perkiraan 6 bulan", { x: 0.95, y: 4.8, w: 6, h: 0.4, fontSize: 16, bold: true, color: C.text2 });
   [["± 3.000", "follower di bulan ke-6 (paling sedikit 2.500). 10.000 = target jangka panjang"], ["± 80.000", "tayangan per bulan dari iklan"], ["≥ 10 orang", "tim siaga di 30 menit pertama setiap posting"]].forEach(([b, l], j) => {
     const x = 0.95 + j * 3.95;
     T(s, b, { x, y: 5.25, w: 3.7, h: 0.7, fontSize: 30, bold: true, color: j === 0 ? C.accent1 : C.text2 });
@@ -118,24 +118,25 @@ async function icon(Comp, color, size = 256) {
   T(s, "Aturan: hanya Reels yang lolos cek 24 jam yang diiklankan. Tidak pernah membeli follower (merusak akun).",
     { x: 0.6, y: 6.2, w: 12.1, h: 0.45, fontSize: 12, italic: true, color: C.accent4 });
 
-  // 5. Weekly steps
+  // 5. Monthly cycle
   s = pres.addSlide({ masterName: "CONTENT" });
-  s.addText("Setiap minggu, 5 langkah sederhana", { placeholder: "title" });
-  const wk = [["Senin", "Minta video", "Kirim daftar video yang perlu direkam ke tim (lewat Google Drive, bukan WhatsApp)."],
-    ["Rabu 19.30", "Posting + tim siaga", "Reels dengan nomor WhatsApp. Minimal 10 orang tim siaga menonton, like, komentar dan share di 30 menit pertama."],
-    ["Kamis", "Cek 24 jam", "Lihat 2 angka: berapa yang nonton sampai habis dan berapa yang share. Lolos atau tidak."],
-    ["Jumat–Minggu", "Uji iklan", "Jika lolos: promosikan Rp 50 ribu/hari selama 3 hari, tujuan kunjungan profil."],
-    ["Senin", "Laporan singkat", "Follower, biaya iklan, biaya per follower baru, chat WhatsApp. Satu halaman."]];
+  s.addText("Sebulan sekali rekam, 4 minggu posting", { placeholder: "title" });
+  const wk = [["Awal bulan", "Panduan rekam", "LinkedERP mengirim panduan rekam untuk 4 Reels bulan depan: tema dan daftar adegan yang mudah."],
+    ["Tanggal 1–20", "Tim merekam", "Cukup dengan HP. Ikuti daftar adegan, upload file asli ke Google Drive paling lambat tanggal 20."],
+    ["Tanggal 21–28", "Kami siapkan", "4 Reels + cover + caption + panduan posting dikirim sebelum akhir bulan."],
+    ["Bulan berikutnya", "Posting", "Setiap Rabu 19.30, satu Reels. Minimal 10 orang tim siaga di 30 menit pertama."],
+    ["Kamis & Senin", "Cek & laporan", "Cek 24 jam, uji iklan jika lolos, dan laporan singkat setiap Senin."]];
   wk.forEach(([d, h, t], j) => {
     const x = 0.6 + j * 2.47;
-    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.5, w: 2.3, h: 4.6, rectRadius: 0.12, fill: { color: C.background2 } });
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.5, w: 2.3, h: 4.6, rectRadius: 0.12, fill: { color: j === 1 ? C.text2 : C.background2 } });
+    const dark = j === 1;
     T(s, String(j + 1), { x: x + 0.25, y: 1.75, w: 0.6, h: 0.6, shape: pres.shapes.OVAL, fill: { color: C.accent1 }, fontSize: 18, bold: true,
       color: C.background1, align: "center", valign: "middle" });
-    T(s, d, { x: x + 0.25, y: 2.55, w: 1.9, h: 0.35, fontSize: 13, bold: true, color: C.accent1 });
-    T(s, h, { x: x + 0.25, y: 2.95, w: 1.9, h: 0.45, fontSize: 17, bold: true, color: C.text2 });
-    T(s, t, { x: x + 0.25, y: 3.5, w: 1.85, h: 2.4, fontSize: 13, color: C.text1, valign: "top" });
+    T(s, d, { x: x + 0.25, y: 2.55, w: 1.9, h: 0.35, fontSize: 13, bold: true, color: dark ? C.accent2 : C.accent1 });
+    T(s, h, { x: x + 0.25, y: 2.95, w: 1.9, h: 0.45, fontSize: 17, bold: true, color: dark ? C.background1 : C.text2 });
+    T(s, t, { x: x + 0.25, y: 3.5, w: 1.85, h: 2.4, fontSize: 13, color: dark ? "E5E7EB" : C.text1, valign: "top" });
   });
-  T(s, "LinkedERP menyiapkan Reels, cover, caption, pengaturan iklan dan laporan. Tim H8KI cukup merekam video, siaga saat posting, dan membalas chat.",
+  T(s, "Tim H8KI cukup merekam sekali sebulan, posting setiap Rabu, siaga saat posting, dan membalas chat. Contoh: video Januari direkam di Desember.",
     { x: 0.6, y: 6.3, w: 12.1, h: 0.45, fontSize: 13, bold: true, color: C.text2 });
 
   // 5b. Standby team
@@ -164,7 +165,7 @@ async function icon(Comp, color, size = 256) {
   // 6. Timeline
   s = pres.addSlide({ masterName: "CONTENT" });
   s.addText("Rencana 6 bulan", { placeholder: "title" });
-  const months = [["Des", "Persiapan & uji", "Nomor WA pusat, link di bio, akun iklan. Uji Reels 5, 6, 7; yang termurah dipromosikan. Ukur biaya per follower."],
+  const months = [["Des", "Persiapan & uji", "Nomor WA pusat, link di bio, akun iklan. Promosikan Reels 5, 6, 7. Tim merekam video untuk Januari."],
     ["Jan", "Promosi Reels terbaik", "Reels dengan biaya per follower termurah dipromosikan sebulan penuh."],
     ["Feb", "Ramadan + evaluasi", "Konten Ramadan. Evaluasi bulan ke-3: lanjut, ubah target, atau ganti cara."],
     ["Mar", "Musim Lebaran", "Reels \"batas aman kirim Lebaran\": Reels paling penting tahun ini."],
@@ -226,19 +227,21 @@ async function icon(Comp, color, size = 256) {
     T(s, d, { x: x + 0.3, y: 5.42, w: 3.3, h: 1.2, fontSize: 12, color: C.text1, valign: "top" });
   });
 
-  // 7c. Commitments vs estimates
+  // 7c. Estimates and what drives results
   s = pres.addSlide({ masterName: "CONTENT" });
-  s.addText("Yang kami janjikan dan yang kami perkirakan", { placeholder: "title" });
+  s.addText("Perkiraan, bukan janji: apa yang menentukan hasil", { placeholder: "title" });
   const colw = (x, dark, head, items) => {
-    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.45, w: 3.85, h: 4.6, rectRadius: 0.12, fill: { color: dark ? C.text2 : C.background2 } });
-    T(s, head, { x: x + 0.35, y: 1.7, w: 3.2, h: 0.5, fontSize: 19, bold: true, color: dark ? C.accent2 : C.text2 });
-    items.forEach((it, k) => T(s, it, { x: x + 0.35, y: 2.35 + k * 0.72, w: 3.2, h: 0.65, fontSize: 13, color: dark ? C.background1 : C.text1, valign: "top" }));
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.45, w: 5.9, h: 4.5, rectRadius: 0.12, fill: { color: dark ? C.text2 : C.background2 } });
+    T(s, head, { x: x + 0.4, y: 1.7, w: 5.1, h: 0.5, fontSize: 20, bold: true, color: dark ? C.accent2 : C.text2 });
+    items.forEach((it, k) => {
+      s.addImage({ data: I.check, x: x + 0.4, y: 2.42 + k * 0.85, w: 0.3, h: 0.3 });
+      T(s, it, { x: x + 0.85, y: 2.38 + k * 0.85, w: 4.75, h: 0.7, fontSize: 15, color: dark ? C.background1 : C.text1, valign: "top" });
+    });
   };
-  colw(0.6, true, "Kami janjikan", ["1 Reels setiap minggu, tepat waktu", "Cover, caption dan panduan posting", "Iklan dijalankan sesuai aturan, tidak melewati anggaran", "Laporan setiap Senin dengan angka asli", "Evaluasi bulan 1 dan 3 + proyeksi baru"]);
-  colw(4.73, false, "Kami perkirakan", ["Jumlah follower (± 3.000, paling sedikit 2.500)", "Tayangan berbayar (± 80.000/bulan)", "Waktu mencapai 10.000 follower", "Chat WhatsApp (dicatat, belum target)"]);
-  colw(8.86, false, "Penentu hasil", ["Kualitas dan kiriman video dari tim", "Tim siaga ikut setiap posting", "Biaya iklan Meta yang naik-turun", "Respon pasar terhadap setiap Reels"]);
+  colw(0.6, true, "Yang kami perkirakan", ["Follower: ± 3.000 di bulan ke-6 (paling sedikit 2.500)", "Tayangan berbayar: ± 80.000 per bulan", "10.000 follower: ± 18 bulan dengan anggaran saat ini", "Chat WhatsApp: dicatat, belum dijadikan target"]);
+  colw(6.8, false, "Yang menentukan hasil", ["Kualitas video dan pengiriman tepat waktu dari tim", "Tim siaga ikut setiap posting", "Biaya iklan Meta yang naik-turun (musim ramai lebih mahal)", "Respon pasar terhadap setiap Reels"]);
   T(s, "Semua proyeksi adalah perkiraan berdasarkan rata-rata pasar Indonesia, bukan jaminan hasil. Angka diperbarui dengan data H8KI sendiri setelah bulan pertama.",
-    { x: 0.6, y: 6.25, w: 12.1, h: 0.5, fontSize: 13, bold: true, color: C.text2 });
+    { x: 0.6, y: 6.2, w: 12.1, h: 0.5, fontSize: 13, bold: true, color: C.text2 });
 
   // 8. Investment: Meta ads only
   s = pres.addSlide({ masterName: "CONTENT" });

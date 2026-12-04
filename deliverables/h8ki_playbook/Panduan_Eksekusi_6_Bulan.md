@@ -3,7 +3,7 @@ Desember 2026 – Mei 2027 · tidak perlu pengalaman media sosial
 
 ## Rencananya dalam satu paragraf
 
-Posting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga di 30 menit pertama. Besoknya, cek dua angka. Kalau Reels bagus, tayangkan ke orang baru dengan iklan Rp 50.000 per hari selama 3 hari ("uji"). Setiap bulan, Reels uji dengan biaya per follower paling murah dipromosikan sebulan penuh, sekitar Rp 65.000 per hari. Setiap Reels menampilkan nomor WhatsApp. Setiap Senin, catat 6 angka. Anggaran iklan: maksimal Rp 3 juta per bulan termasuk PPN, dibayar langsung oleh H8KI ke Meta. Perkiraan: sekitar 3.000 follower di akhir Mei (paling sedikit 2.500) dan sekitar 80.000 tayangan berbayar per bulan. 10.000 follower adalah target jangka panjang (lihat Bagian 7).
+Video direkam sebulan sekali, satu bulan sebelumnya (video Januari direkam di Desember). Dari situ disiapkan 4 Reels lengkap, lalu diposting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga di 30 menit pertama. Besoknya, cek dua angka. Kalau Reels bagus, tayangkan ke orang baru dengan iklan Rp 50.000 per hari selama 3 hari ("uji"). Setiap bulan, Reels uji dengan biaya per follower paling murah dipromosikan sebulan penuh, sekitar Rp 65.000 per hari. Setiap Reels menampilkan nomor WhatsApp. Setiap Senin, catat 6 angka. Anggaran iklan: maksimal Rp 3 juta per bulan termasuk PPN, dibayar langsung oleh H8KI ke Meta. Perkiraan: sekitar 3.000 follower di akhir Mei (paling sedikit 2.500) dan sekitar 80.000 tayangan berbayar per bulan. 10.000 follower adalah target jangka panjang (lihat Bagian 8).
 
 ## Bagian 1: persiapan sekali saja (minggu 7 Desember, ± 2 jam)
 
@@ -18,10 +18,18 @@ Posting 1 Reels setiap Rabu pukul 19.30 WIB, dengan minimal 10 orang tim siaga d
 | 7 | Bentuk tim siaga | Grup WhatsApp "Tim Siaga Reels" berisi minimal 10 orang (target 20) dari semua cabang, semuanya sudah follow akun H8KI. Pilih satu koordinator |
 | 8 | Catat angka awal | Jumlah follower hari ini dan tanggalnya. Semua hasil diukur dari angka ini |
 
-## Bagian 2: setiap minggu
+## Bagian 2: setiap bulan, rekam sekali
 
-### Senin: minta video
-Kirim teks "Footage needed" (video yang perlu direkam) untuk Reels berikutnya dari rencana 52 minggu (kolom J) ke tim. Minta file asli lewat Google Drive, bukan WhatsApp.
+| Kapan | Siapa | Apa |
+|---|---|---|
+| Tanggal 1–3 | LinkedERP | Kirim **Panduan Rekam Video** untuk 4 Reels bulan depan (tema + daftar adegan, contoh: `briefs/Panduan_Rekam_Video_Januari_2027`) |
+| Tanggal 1–20 | Tim H8KI | Rekam dengan HP sesuai panduan, upload file asli ke folder Google Drive bulan itu. **Batas: tanggal 20** |
+| Tanggal 21–28 | LinkedERP | Siapkan 4 Reels + cover + caption + panduan posting, kirim ke tim |
+| Bulan berikutnya | Tim H8KI | Posting 1 Reels setiap Rabu 19.30 (Bagian 3) |
+
+Jika video sebuah Reels tidak masuk sampai tanggal 20, Reels itu diganti topik lain dari video yang sudah ada.
+
+## Bagian 3: setiap minggu
 
 ### Rabu 19.30: posting Reels + tim siaga
 Ikuti panduan posting Reels tersebut. Setiap Reels wajib memuat:
@@ -61,7 +69,7 @@ Instagram > Profil > Dasbor profesional > Alat iklan > promosi yang sudah selesa
 
 **Biaya per follower = jumlah dibelanjakan ÷ jumlah follow.** Contoh: Rp 150.000 ÷ 25 follow = Rp 6.000 per follower.
 
-## Bagian 3: setiap bulan
+## Bagian 4: promosi bulanan
 
 ### Minggu pertama setiap bulan: mulai promosi follower bulanan
 1. Pilih Reels dengan **biaya per follower paling murah** dari uji bulan lalu.
@@ -78,15 +86,15 @@ Lihat biaya per follower promosi bulanan untuk 7 hari terakhir:
 | Di atas Rp 10.000 | Hentikan (Alat iklan > Jeda) dan promosikan Reels uji terbaik berikutnya |
 
 ### Desember berbeda
-Minggu pertama: uji tiga Reels yang sudah tayang (5, 6 dan 7), masing-masing Rp 50.000 per hari selama 3 hari. Mulai minggu kedua, promosikan yang paling murah sekitar Rp 65.000 per hari sampai 31 Desember.
+Minggu pertama: uji tiga Reels yang sudah tayang (5, 6 dan 7), masing-masing Rp 50.000 per hari selama 3 hari. Mulai minggu kedua, promosikan yang paling murah sekitar Rp 65.000 per hari sampai 31 Desember. Di bulan Desember tim juga merekam video untuk Reels Januari (batas 20 Desember).
 
-## Bagian 4: laporan Senin (satu tabel, kirim ke H8KI)
+## Bagian 5: laporan Senin (satu tabel, kirim ke H8KI)
 
 | Minggu | Total follower | Follower baru minggu ini | Tayangan dari iklan | Biaya iklan minggu ini | Biaya per follower | Tim siaga ikut | Chat WhatsApp "Instagram" (dicatat) |
 |---|---|---|---|---|---|---|---|
 | 7 Des | 1.000 | – | – | – | – | – | – |
 
-## Bagian 5: batas anggaran (jangan dilewati)
+## Bagian 6: batas anggaran (jangan dilewati)
 
 | Pos | Per bulan |
 |---|---|
@@ -97,7 +105,7 @@ Minggu pertama: uji tiga Reels yang sudah tayang (5, 6 dan 7), masing-masing Rp 
 
 Jika Reels tidak lolos cek 24 jam, uangnya tidak dipakai.
 
-## Bagian 6: target dan titik evaluasi
+## Bagian 7: target dan titik evaluasi
 
 | Akhir bulan | Follower | Tayangan dari iklan |
 |---|---|---|
@@ -114,7 +122,7 @@ Jika Reels tidak lolos cek 24 jam, uangnya tidak dipakai.
 - **Akhir Februari:** putuskan bersama H8KI untuk lanjut, ubah, atau berhenti.
 - **Jangan pernah** membeli follower atau memakai "jasa follower": akun bisa rusak.
 
-## Bagian 7: target 10.000 follower dan cara menyampaikannya
+## Bagian 8: target 10.000 follower dan cara menyampaikannya
 
 Perlu ± 9.000 follower baru. Dengan biaya rata-rata ± Rp 6.500 per follower dari iklan dan ± 100 follower organik per bulan:
 
@@ -126,9 +134,7 @@ Perlu ± 9.000 follower baru. Dengan biaya rata-rata ± Rp 6.500 per follower da
 
 Semakin besar anggaran di area yang sama, biaya per follower biasanya ikut naik. Tabel ini diperbarui setelah bulan 1 dengan biaya per follower yang sebenarnya.
 
-**Yang kami janjikan (bisa dikontrol):** 1 Reels setiap minggu tepat waktu; cover, caption dan panduan posting; iklan sesuai aturan dan tidak melewati anggaran; laporan setiap Senin dengan angka asli; evaluasi bulan 1 dan 3 dengan proyeksi baru.
-
-**Yang kami perkirakan (tidak bisa dijamin):** jumlah follower, tayangan berbayar, waktu mencapai 10.000 follower, chat WhatsApp.
+**Yang kami perkirakan (bukan jaminan):** jumlah follower, tayangan berbayar, waktu mencapai 10.000 follower, chat WhatsApp.
 
 **Penentu hasil:** kualitas dan kiriman video dari tim, keikutsertaan tim siaga, biaya iklan Meta yang naik-turun, dan respon pasar terhadap setiap Reels.
 

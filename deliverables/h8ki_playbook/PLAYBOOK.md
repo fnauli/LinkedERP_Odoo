@@ -35,7 +35,8 @@ Lessons from the trial: real team footage beats AI stories; text hook readable f
 one continuous licensed track with cuts on its beat; no buttons/CTAs during an emotional moment; avoid
 repeating an earlier Reel's format; audio in sync with the picture; footage via WhatsApp is too low-res.
 
-Commercial: LinkedERP charges H8KI nothing for now. H8KI's only cost is Meta ads, max Rp 3 juta a month
+Commercial: LinkedERP is helping free of charge (no fee, no revenue) for now; never phrase anything as LinkedERP
+"promising" results. H8KI's only cost is Meta ads, max Rp 3 juta a month
 including PPN, paid directly to Meta. Targets for Dec 2026 – May 2027: about 3,000 followers (floor 2,500)
 and about 80,000 views a month from ads. WhatsApp chats are recorded, not targeted, in the first 6 months. The owner's
 long-term goal is 10,000 followers: at about Rp 3 juta a month that is roughly 18 months (13–22); about 12 months
@@ -44,9 +45,12 @@ commit only to the work (weekly Reel, ads within budget, Monday report), never t
 
 ## 3. The weekly routine (one Reel a week)
 
-1. **Pick the week's row** in `content_plan.csv` (next row with status `Planned`).
-2. **Request footage** from the team on WhatsApp using the row's "footage needed" text, at least a week
-   ahead: originals via Google Drive, steady phone, 10–20 s per shot.
+1. **Monthly batch (agreed with Ferry):** on the 1st–3rd of each month, write the filming guide for next
+   month's 4 Reels from `content_plan.csv` (template: `briefs/Panduan_Rekam_Video_Januari_2027.md`: phone only,
+   10 simple rules, a table of scenes per Reel, checklist). The team uploads originals to Google Drive by the
+   20th; LinkedERP delivers all 4 Reels, covers, captions and posting guides by the 28th. The team posts one a
+   week the following month.
+2. If a Reel's footage is missing by the 20th, swap in another topic that can be made from existing footage.
 3. **Choose the slot**: Instagram peak (default Wednesday 19.30 WIB, after Isya; Ramadan 20.30; greetings
    the morning of the day; avoid 17.50–19.05, Maghrib to Isya). Then check the timing chart with the
    `qmdj-weekly` / `qmdj-reader` skills (activity `outreach`), and pick the best workable evening hour.
