@@ -12,7 +12,18 @@ Hanya ada **dua jenis iklan**, dan keduanya dibuat langsung dari aplikasi Instag
 
 Batas per bulan: **5 uji (Rp 750.000) + 1 promosi bulanan (Rp 1.950.000) = Rp 2.700.000**, ditambah **PPN 11% Rp 297.000** = **Rp 2.997.000**. Meta menambahkan PPN di atas anggaran yang kita isi, jadi angka yang diisi di Instagram adalah angka **sebelum PPN**.
 
-**Siapa yang mengatur iklan:** satu orang saja (misalnya koordinator media sosial), dari HP yang login ke akun @hokilogistiklionindo. Jangan sampai dua orang membuat iklan di bulan yang sama tanpa koordinasi.
+**Siapa yang mengatur iklan: Koordinator H8KI.** Hanya satu orang, dari HP yang login ke akun @hokilogistiklionindo. Orang lain tidak membuat, mengubah, atau menjeda iklan tanpa koordinasi dengan Koordinator.
+
+| Tugas | Koordinator H8KI | LinkedERP |
+|---|---|---|
+| Persiapan akun, kartu H8KI, batas belanja (Bagian 1) | Mengerjakan | Mendampingi lewat panggilan/WhatsApp jika perlu |
+| Cek 24 jam setiap Reels | Mengirim tangkapan layar Insights | Memberi tahu: lolos / tidak lolos |
+| Membuat iklan uji dan promosi (Bagian 2) | Mengerjakan | Mengecek tangkapan layar ringkasan sebelum diterbitkan (bulan pertama) |
+| Memilih pemenang uji, jeda atau ganti promosi | Mengusulkan berdasarkan angka | Menghitung dan menyarankan |
+| Laporan Senin (Bagian 6) | Mengirim | Merangkum dan memperbarui perkiraan |
+| Batas Rp 3 juta per bulan | Bertanggung jawab | Mengingatkan |
+
+LinkedERP **tidak memerlukan password** akun Instagram, Facebook, atau kartu H8KI. Semua dikerjakan Koordinator; LinkedERP hanya melihat tangkapan layar.
 
 Nama tombol di aplikasi bisa sedikit berbeda tergantung versi dan bahasa HP. Di panduan ini ditulis **nama Indonesia** (nama Inggris dalam kurung).
 
@@ -79,8 +90,9 @@ Audiens ini dibuat saat pertama kali membuat iklan (Langkah 3 di Bagian 2), lalu
 **Langkah 5. Periksa dan kirim**
 1. Ketuk **Berikutnya**, periksa ringkasan: tujuan, audiens, anggaran harian, durasi, total.
 2. Pastikan metode pembayaran adalah **kartu H8KI**.
-3. Ketuk **Promosikan Reel** (Boost reel). Meta meninjau iklan, biasanya kurang dari 24 jam.
-4. Tulis di grup koordinasi: *"Iklan [uji/promosi] Reels [judul] mulai [tanggal], Rp [harian]/hari × [hari] hari."*
+3. Bulan pertama (Januari): kirim tangkapan layar ringkasan ke LinkedERP dan tunggu "OK" sebelum lanjut.
+4. Ketuk **Promosikan Reel** (Boost reel). Meta meninjau iklan, biasanya kurang dari 24 jam.
+5. Tulis di grup koordinasi: *"Iklan [uji/promosi] Reels [judul] mulai [tanggal], Rp [harian]/hari × [hari] hari."*
 
 ## Bagian 3. Kalender anggaran
 

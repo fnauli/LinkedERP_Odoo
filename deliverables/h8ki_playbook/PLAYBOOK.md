@@ -16,6 +16,7 @@ Hand-over file for any new session (Claude Code or a claude.ai Project). Read th
 | Hashtags | Always #H8KI #H8KILogistikLionindo, plus 3–4 topical ones |
 | **WhatsApp in every Reel** | Every Reel must lead to a sale: (1) the H8KI central WhatsApp number shown large on the end card, (2) the number in the caption plus "klik link di bio", (3) bio link `wa.me/62…?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` so Instagram chats can be counted, (4) promoted Reels use the "Send WhatsApp message" button. Caption links are not clickable on Instagram, so always point to the bio. |
 | Paid ads | Max Rp 3 juta a month including PPN: about Rp 1.95 jt monthly follower promotion (best tested Reel, goal "More profile visits", ~Rp 65K/day) + about Rp 750K tests (Rp 50K/day x 3 days, only Reels passing the 24-hour check: skip rate under 50% and average watch time at least 8 s). No WhatsApp ads before month 4. Never buy followers. Step-by-step: `Panduan_Eksekusi_FY27.md`. |
+| Ads operator | The H8KI coordinator runs all ads from the Hoki account and card; LinkedERP reviews screenshots and advises (no logins). |
 | Standby team | At least 10 people (target 20) from all branches, in a WhatsApp group: watch to the end, like, save, comment (4+ words, not identical) and share in the first 30 minutes after every post (19.30–20.00). The coordinator records attendance. |
 | Language | Videos, captions and posting guides in Bahasa Indonesia. Talk to Ferry (LinkedERP) in English. |
 
