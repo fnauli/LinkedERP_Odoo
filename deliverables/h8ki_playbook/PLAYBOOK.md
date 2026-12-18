@@ -98,3 +98,4 @@ itself needs the team's footage first, so the task should end by listing the foo
 | `Panduan_Eksekusi_FY27.md` / `.docx` | Step-by-step guide (Bahasa) to run the posts, standby team and paid ads, no experience needed |
 | `H8KI_Rencana_Instagram_FY27.pptx` / `build_deck_fy27.js` | FY27 plan deck for the H8KI team (Bahasa) and its generator |
 | `build_plan.py` | Regenerates both from one list |
+| `ads/Panduan_Anggaran_Iklan_Per_Reels.md` / `.docx` | Bahasa step-by-step: boosting a Reel in the Instagram app, budget per Reel (test Rp 50K × 3 days; monthly promotion), spending limit, January 2027 budget calendar, cost-per-follower checks |
