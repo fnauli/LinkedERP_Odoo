@@ -16,8 +16,7 @@ Instagram + Facebook · **Rabu, 9 Desember 2026, pukul 19.30 WIB** (setelah Isya
 ## 2. Sebelum posting
 
 - [ ] Brand: **H8KI Logistik Lionindo** (nama resmi: PT Hoki Logistik Lionindo). **Jangan tag atau menyebut Lion Parcel**, **jangan sebut kota atau satu cabang**.
-- [ ] **Link WhatsApp di bio sudah aktif**: `wa.me/62…?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir`. Kartu akhir video mengarahkan ke link ini.
-- [ ] Ganti `[NOMOR WA PUSAT]` di caption dengan nomor WhatsApp pusat H8KI. (Jika nomor sudah dikirim ke LinkedERP, nomor juga bisa ditambahkan besar di kartu akhir video.)
+- [ ] **Link WhatsApp di bio sudah aktif**: `https://wa.me/6281536587039?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir`. Kartu akhir video mengarahkan ke link ini.
 - [ ] **Tim siaga** (minimal 10 orang, target 20) sudah diingatkan di grup WhatsApp untuk pukul 19.30–20.00.
 - [ ] Putar video sekali dengan suara.
 
@@ -32,7 +31,7 @@ Instagram + Facebook · **Rabu, 9 Desember 2026, pukul 19.30 WIB** (setelah Isya
 7. Lokasi: **kosongkan**. **Bagikan ke Facebook: AKTIF.** **Upload at highest quality: AKTIF.**
 8. Bagikan.
 
-Caption (salin persis, ganti nomor WA):
+Caption (salin persis):
 
 ```
 Kenapa paket di H8KI dibungkus beda-beda? 📦 Karena beda barang, beda cara:
@@ -44,7 +43,7 @@ Kenapa paket di H8KI dibungkus beda-beda? 📦 Karena beda barang, beda cara:
 
 Simpan video ini sebelum kirim paket berikutnya 🔖
 Bingung barangmu cocok pakai cara yang mana? Tanya dulu ke tim kami:
-💬 WhatsApp [NOMOR WA PUSAT], atau klik link di bio
+💬 WhatsApp 0815-3658-7039, atau klik link di bio
 
 H8KI Logistik Lionindo (PT Hoki Logistik Lionindo). Video asli, diedit dengan bantuan AI.
 Musik: "Life of Riley" oleh Kevin MacLeod (incompetech.com), lisensi Creative Commons: By Attribution 4.0

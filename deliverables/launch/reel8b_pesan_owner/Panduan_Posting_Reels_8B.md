@@ -19,8 +19,7 @@ Urutan Desember: Reels #7 (suara Owner) Jumat 4 Des → Reels #8 (tips packing) 
 
 - [ ] **Konfirmasi ke Pak Gunardi** bahwa rekaman ini (awalnya pesan untuk Pak Ferry) boleh ditayangkan sebagai Reels. Izin sebelumnya diberikan untuk Reels #7.
 - [ ] Brand: **H8KI Logistik Lionindo** (nama resmi: PT Hoki Logistik Lionindo). **Jangan tag atau menyebut Lion Parcel**, **jangan sebut kota atau satu cabang**.
-- [ ] **Link WhatsApp di bio sudah aktif**: `wa.me/62…?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir`.
-- [ ] Ganti `[NOMOR WA PUSAT]` di caption dengan nomor WhatsApp pusat H8KI.
+- [ ] **Link WhatsApp di bio sudah aktif**: `https://wa.me/6281536587039?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir`.
 - [ ] Jika Pak Gunardi punya akun Instagram pribadi, **tandai (tag)** beliau.
 - [ ] **Tim siaga** (minimal 10 orang, target 20) sudah diingatkan untuk pukul 19.30–20.00.
 
@@ -35,7 +34,7 @@ Urutan Desember: Reels #7 (suara Owner) Jumat 4 Des → Reels #8 (tips packing) 
 7. Lokasi: **kosongkan**. **Bagikan ke Facebook: AKTIF.** **Upload at highest quality: AKTIF.**
 8. Bagikan.
 
-Caption (salin persis, ganti nomor WA):
+Caption (salin persis):
 
 ```
 "Tidak ada bisnis yang buru-buru." 🌱
@@ -47,7 +46,7 @@ Gampang diucapkan, tapi praktiknya perlu diuji kesabaran 💪
 Tag teman yang lagi merintis usaha 👇 Saling support ya!
 
 Kirim paket untuk usahamu? Chat tim kami:
-💬 WhatsApp [NOMOR WA PUSAT], atau klik link di bio
+💬 WhatsApp 0815-3658-7039, atau klik link di bio
 
 H8KI Logistik Lionindo (PT Hoki Logistik Lionindo). Video & suara asli, diedit dengan bantuan AI.
 

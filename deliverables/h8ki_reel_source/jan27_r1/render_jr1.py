@@ -186,13 +186,15 @@ def overlays(img, t):
         draw_text(img, "kami jaga sampai berangkat.", font("xb", 60), W / 2, 805 + dy, GOLD, a, s, shadow=0.9, blur=14)
         a, s = stamp(t, T_END + 0.9)
         if a > 0:
-            paste_layer(img, pill("Chat WhatsApp  ·  link di bio", font("xb", 46), GREEN + (255,), icon=wa_icon(56),
-                                  padx=40, h=110), W / 2, 975, a, s)
-        a, s, dy = pop(t, T_END + 1.3, 0.5)
+            paste_layer(img, pill("0815-3658-7039", font("xb", 64), GREEN + (255,), icon=wa_icon(68),
+                                  padx=44, h=132), W / 2, 985, a, s)
+        a, s, dy = pop(t, T_END + 1.15, 0.5)
+        draw_text(img, "Chat WhatsApp atau klik link di bio", font("sb", 40), W / 2, 1100 + dy, WHITE, a, s, shadow=0.9, blur=12)
+        a, s, dy = pop(t, T_END + 1.4, 0.5)
         if a > 0:
-            paste_layer(img, pill("Follow untuk cerita tim kami", font("b", 36), INK + (225,), padx=34, h=84), W / 2, 1105 + dy, a, s)
-        a, s, dy = pop(t, T_END + 1.5, 0.5)
-        draw_text(img, "H8KI Logistik Lionindo", font("sb", 36), W / 2, 1215 + dy, (225, 228, 235), a, s, shadow=0.9, blur=10)
+            paste_layer(img, pill("Follow untuk cerita tim kami", font("b", 36), INK + (225,), padx=34, h=84), W / 2, 1210 + dy, a, s)
+        a, s, dy = pop(t, T_END + 1.6, 0.5)
+        draw_text(img, "H8KI Logistik Lionindo", font("sb", 36), W / 2, 1315 + dy, (225, 228, 235), a, s, shadow=0.9, blur=10)
 
 
 def frame(k):

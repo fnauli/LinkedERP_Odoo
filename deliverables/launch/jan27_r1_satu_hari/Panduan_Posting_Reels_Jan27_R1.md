@@ -9,7 +9,7 @@ Instagram + Facebook · **Rabu, 6 Januari 2027, pukul 19.30 WIB** · akun @hokil
 | Video | **`H8KI_Jan27_R1_SatuHariDiH8KI.mp4`** (31 detik, 9:16). Semua rekaman asli dari tim (rekaman 18–19 Desember). Musik: "Funkorama" (Kevin MacLeod, lisensi CC BY 4.0, **kredit wajib di caption**). Suara obrolan di latar sudah dihilangkan. |
 | Sampul | `COVER_Jan27_R1_SatuHariDiH8KI.jpg`: *"Satu hari di H8KI · 09.00 – 20.30"* |
 | Cerita | Hook: layar HP menyala jam **09:01**, teks *"Satu hari di H8KI, dari buka sampai paket berangkat"*. Lalu jam di layar berputar maju di setiap potongan, dengan garis "Pagi → Malam" di bawah: **09.00** outlet buka · **10.00** paket pelanggan diterima · **11.00** ditimbang dengan teliti · **13.00** disusun rapi · **14.00** kurir berangkat jemput paket · **15.00** disortir per tujuan · **17.00** dimuat ke mobil · **20.30** malam: siap berangkat. Penutup: *"Setiap hari, setiap paket, kami jaga sampai berangkat."* |
-| Ajakan | Kartu akhir: tombol hijau **"Chat WhatsApp · link di bio"** + *"Follow untuk cerita tim kami"*. |
+| Ajakan | Kartu akhir: nomor WhatsApp besar di tombol hijau **0815-3658-7039** + *"Chat WhatsApp atau klik link di bio"* + *"Follow untuk cerita tim kami"*. |
 | Privasi & merek | Logo dan papan Lion Parcel, mobil kurir (logo dan plat nomor), catatan di kaca (nomor rekening), papan nomor HP cabang, dan label alamat paket **sudah diburamkan**. Papan **H8KI LOGISTIK** tetap terlihat jelas. |
 | Perkiraan 7 hari | Sekitar **800–1.500 views** tanpa iklan. Ini perkiraan, bukan janji. |
 
@@ -17,8 +17,7 @@ Instagram + Facebook · **Rabu, 6 Januari 2027, pukul 19.30 WIB** · akun @hokil
 
 - [ ] **Izin wajah**: tim yang terlihat jelas (staf di meja penerimaan, tim yang memuat mobil dan truk) sudah setuju tampil.
 - [ ] Brand: **H8KI Logistik Lionindo** (nama resmi: PT Hoki Logistik Lionindo). **Jangan tag atau menyebut Lion Parcel**, **jangan sebut kota atau satu cabang**.
-- [ ] **Link WhatsApp di bio sudah aktif**: `wa.me/62…?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir`.
-- [ ] Ganti `[NOMOR WA PUSAT]` di caption dengan nomor WhatsApp pusat H8KI.
+- [ ] **Link WhatsApp di bio sudah aktif**: `https://wa.me/6281536587039?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir`.
 - [ ] **Tim siaga** (minimal 10 orang, target 20) sudah diingatkan untuk pukul 19.30–20.00.
 
 ## 3. Cara posting (Rabu, tepat 19.30)
@@ -32,7 +31,7 @@ Instagram + Facebook · **Rabu, 6 Januari 2027, pukul 19.30 WIB** · akun @hokil
 7. Lokasi: **kosongkan**. **Bagikan ke Facebook: AKTIF.** **Upload at highest quality: AKTIF.**
 8. Bagikan.
 
-Caption (salin persis, ganti nomor WA):
+Caption (salin persis):
 
 ```
 Satu hari di H8KI, dari jam 9 pagi sampai malam ⏰📦
@@ -49,7 +48,7 @@ Setiap hari, setiap paket, kami jaga sampai berangkat 💪
 Terima kasih tim H8KI di semua cabang!
 
 Mau kirim paket? Chat tim kami:
-💬 WhatsApp [NOMOR WA PUSAT], atau klik link di bio
+💬 WhatsApp 0815-3658-7039, atau klik link di bio
 
 H8KI Logistik Lionindo (PT Hoki Logistik Lionindo). Video asli tim, diedit dengan bantuan AI.
 Musik: "Funkorama" oleh Kevin MacLeod (incompetech.com), lisensi Creative Commons: By Attribution 4.0

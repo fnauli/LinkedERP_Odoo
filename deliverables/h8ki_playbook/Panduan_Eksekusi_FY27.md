@@ -11,7 +11,7 @@ Video direkam sebulan sekali, satu bulan sebelumnya (video Januari direkam di De
 |---|---|---|
 | 1 | Dapatkan nomor WhatsApp pusat dari H8KI | Satu nomor untuk semua cabang, di aplikasi WhatsApp Business, dengan satu admin yang membalas dalam 15 menit pada jam kerja |
 | 2 | Pastikan akun sudah akun Profesional | Instagram > Profil > ☰ > Pengaturan > "Jenis akun dan alat". Harus tertulis Bisnis. Jika belum, ketuk "Beralih ke akun profesional" > Bisnis |
-| 3 | Pasang link WhatsApp di bio | Edit profil > Tautan > Tambah tautan eksternal. Tempel `https://wa.me/62XXXXXXXXXX?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` (ganti 62XXXXXXXXXX dengan nomornya; angka 0 di depan menjadi 62). Judul: "Chat WhatsApp / Cek Ongkir". Pindahkan ke paling atas |
+| 3 | Pasang link WhatsApp di bio | Edit profil > Tautan > Tambah tautan eksternal. Tempel `https://wa.me/6281536587039?text=Halo%20H8KI%2C%20saya%20dari%20Instagram%2C%20mau%20cek%20ongkir` (nomor WhatsApp pusat H8KI: 0815-3658-7039). Judul: "Chat WhatsApp / Cek Ongkir". Pindahkan ke paling atas |
 | 4 | Tambahkan tombol WhatsApp | Edit profil > Tombol tindakan (atau Opsi kontak) > WhatsApp > masukkan nomor yang sama |
 | 5 | Tambahkan metode pembayaran iklan | Instagram > Profil > ☰ > "Pembayaran iklan". Pakai kartu H8KI atau metode pembayaran yang tersedia di Indonesia. H8KI membayar langsung ke Meta |
 | 6 | Buat label di WhatsApp | Di WhatsApp Business: Label > label baru "Instagram". Admin memberi label pada setiap chat yang diawali "saya dari Instagram" |
